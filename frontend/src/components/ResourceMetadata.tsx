@@ -1,0 +1,4 @@
+export function formatResourceSize(bytes: number): string {
+  if (bytes < 1_000_000) return `${Math.max(1, Math.round(bytes / 1024))} KB`;
+  return `${(bytes / 1_000_000).toFixed(1)} MB`;
+}

@@ -1,0 +1,16 @@
+# Dependencies and generated output
+**/node_modules/
+**/dist/
+**/coverage/
+*.tsbuildinfo
+
+# Local environment files; keep the safe example template
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# External reference material, not part of the ANVAY project source
+/prompts and context/poster anti-slop guidelines.pdf

@@ -426,3 +426,20 @@ def test_seed_loader_is_idempotent_with_temporary_fixtures(api, monkeypatch, tmp
             )
         )
         assert tags == {"database", "demo-data"}
+
+
+def test_repository_seed_is_served_by_the_resources_api(api, monkeypatch) -> None:
+    """The committed seed data must satisfy the API response schemas, notes included."""
+    from app import seed
+
+    monkeypatch.setattr(seed, "SessionLocal", api.sessions)
+    seed.seed_database()
+
+    everything = api.client.get("/api/resources", params={"limit": 50})
+    assert everything.status_code == 200
+    assert everything.json()["total"] == 30
+    notes = api.client.get("/api/resources", params={"type": "notes"})
+    assert notes.status_code == 200
+    assert notes.json()["total"] == 6
+    note_id = notes.json()["items"][0]["id"]
+    assert api.client.get(f"/api/resources/{note_id}").status_code == 200

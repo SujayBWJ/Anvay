@@ -154,7 +154,9 @@ export const api = {
       if (value !== undefined && value !== "") params.set(key, String(value));
     });
     const query = params.toString();
-    return request<Resource[]>(`/api/resources${query ? `?${query}` : ""}`);
+    return request<Resource[] | { items: Resource[] }>(
+      `/api/resources${query ? `?${query}` : ""}`,
+    ).then((result) => (Array.isArray(result) ? result : result.items));
   },
   getResource: (resourceId: string) =>
     request<Resource>(`/api/resources/${resourceId}`),

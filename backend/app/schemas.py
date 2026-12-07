@@ -97,7 +97,7 @@ class Resource(ApiSchema):
     title: str
     description: str
     exam_session: str
-    exam_type: Literal["semester_end", "internal", "supplementary"]
+    exam_type: Literal["semester_end", "internal", "supplementary", "N/A"]
     academic_year: int
     source_label: str
     provenance: Literal["admin_seeded", "contributed"]

@@ -53,7 +53,7 @@ export interface Resource {
   title: string;
   description: string;
   exam_session: string;
-  exam_type: "semester_end" | "internal" | "supplementary";
+  exam_type: "semester_end" | "internal" | "supplementary" | "N/A";
   academic_year: number;
   source_label: string;
   provenance: Provenance;

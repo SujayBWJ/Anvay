@@ -38,6 +38,13 @@ def test_health_and_features_are_public(api, monkeypatch) -> None:
         "f7_contribute": False,
     }
 
+    monkeypatch.setattr(get_settings(), "ENABLE_F4", True)
+    assert api.client.get("/api/features").json() == {
+        "f4_insights": True,
+        "f5_drafting": False,
+        "f7_contribute": False,
+    }
+
     from sqlalchemy.exc import SQLAlchemyError
 
     from app.routers import health

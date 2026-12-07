@@ -6,6 +6,7 @@ import {
   Routes,
 } from "react-router-dom";
 import { api, USE_MOCK } from "./api/client";
+import { ApiError } from "./api/errors";
 import type { FeatureFlags, Me, Role } from "./api/types";
 import { AppShell } from "./components/AppShell";
 import { ErrorToast } from "./components/ErrorToast";
@@ -404,6 +405,15 @@ function RouteSet({
   );
 }
 
+async function loadSession(): Promise<Me> {
+  try {
+    return await api.getMe();
+  } catch (error) {
+    if (error instanceof ApiError && error.status === 401) return api.createGuest();
+    throw error;
+  }
+}
+
 export default function App({ queryClient }: AppProps) {
   const [toast, setToast] = useState<string | null>(null);
   const featuresQuery = useQuery({
@@ -414,7 +424,7 @@ export default function App({ queryClient }: AppProps) {
   });
   const userQuery = useQuery({
     queryKey: ["me"],
-    queryFn: api.getMe,
+    queryFn: loadSession,
     staleTime: 30_000,
   });
 
@@ -422,6 +432,9 @@ export default function App({ queryClient }: AppProps) {
     const error = featuresQuery.error ?? userQuery.error;
     if (error instanceof Error) setToast(error.message);
   }, [featuresQuery.error, userQuery.error]);
+
+  // Wait for the session cookie; other screens' requests need it.
+  if (userQuery.isPending) return <p role="status">Loading…</p>;
 
   return (
     <>

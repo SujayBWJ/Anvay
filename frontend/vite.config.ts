@@ -14,5 +14,7 @@ export default defineConfig({
     },
     setupFiles: ["./src/test/setup.ts"],
     clearMocks: true,
+    // The component tests run against the offline mock API.
+    env: { VITE_USE_MOCK: "true" },
   },
 });

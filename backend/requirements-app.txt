@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+sqlalchemy>=2
+alembic
+argon2-cffi
+python-multipart
+pymupdf
+pytesseract
+pillow
+httpx
+anthropic
+pytest
+ruff

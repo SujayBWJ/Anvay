@@ -1,0 +1,572 @@
+[
+  {
+    "id": "resource-dbms-pyq-2021",
+    "subject_id": "subject-dbms",
+    "type": "pyq",
+    "title": "DBMS 2021 - May 2021 Internal - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "May 2021",
+    "exam_type": "internal",
+    "academic_year": 2021,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE501",
+      "2021",
+      "demo"
+    ],
+    "file": "pdfs/dbms_pyq_2021_may_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-dbms-pyq-2022",
+    "subject_id": "subject-dbms",
+    "type": "pyq",
+    "title": "DBMS 2022 - Nov 2022 Semester End - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "Nov 2022",
+    "exam_type": "semester_end",
+    "academic_year": 2022,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE501",
+      "2022",
+      "demo"
+    ],
+    "file": "pdfs/dbms_pyq_2022_nov_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-dbms-pyq-2023",
+    "subject_id": "subject-dbms",
+    "type": "pyq",
+    "title": "DBMS 2023 - Nov 2023 Semester End - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "Nov 2023",
+    "exam_type": "semester_end",
+    "academic_year": 2023,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE501",
+      "2023",
+      "demo"
+    ],
+    "file": "pdfs/dbms_pyq_2023_nov_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-dbms-pyq-2024",
+    "subject_id": "subject-dbms",
+    "type": "pyq",
+    "title": "DBMS 2024 - May 2024 Supplementary - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "May 2024",
+    "exam_type": "supplementary",
+    "academic_year": 2024,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE501",
+      "2024",
+      "demo"
+    ],
+    "file": "pdfs/dbms_pyq_2024_may_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-dbms-notes-2024",
+    "subject_id": "subject-dbms",
+    "type": "notes",
+    "title": "Database Management Systems Unit Revision Notes - Synthetic Demo",
+    "description": "Original synthetic revision notes for demo navigation.",
+    "exam_session": "N/A",
+    "exam_type": "N/A",
+    "academic_year": 2024,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE501",
+      "notes",
+      "demo"
+    ],
+    "file": "pdfs/dbms_revision_notes_2024_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-os-pyq-2021",
+    "subject_id": "subject-os",
+    "type": "pyq",
+    "title": "Operating Systems 2021 - May 2021 Internal - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "May 2021",
+    "exam_type": "internal",
+    "academic_year": 2021,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE502",
+      "2021",
+      "demo"
+    ],
+    "file": "pdfs/os_pyq_2021_may_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-os-pyq-2022",
+    "subject_id": "subject-os",
+    "type": "pyq",
+    "title": "Operating Systems 2022 - Nov 2022 Semester End - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "Nov 2022",
+    "exam_type": "semester_end",
+    "academic_year": 2022,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE502",
+      "2022",
+      "demo"
+    ],
+    "file": "pdfs/os_pyq_2022_nov_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-os-pyq-2023",
+    "subject_id": "subject-os",
+    "type": "pyq",
+    "title": "Operating Systems 2023 - Nov 2023 Semester End - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "Nov 2023",
+    "exam_type": "semester_end",
+    "academic_year": 2023,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE502",
+      "2023",
+      "demo"
+    ],
+    "file": "pdfs/os_pyq_2023_nov_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-os-pyq-2024",
+    "subject_id": "subject-os",
+    "type": "pyq",
+    "title": "Operating Systems 2024 - May 2024 Supplementary - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "May 2024",
+    "exam_type": "supplementary",
+    "academic_year": 2024,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE502",
+      "2024",
+      "demo"
+    ],
+    "file": "pdfs/os_pyq_2024_may_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-os-notes-2024",
+    "subject_id": "subject-os",
+    "type": "notes",
+    "title": "Operating Systems Unit Revision Notes - Synthetic Demo",
+    "description": "Original synthetic revision notes for demo navigation.",
+    "exam_session": "N/A",
+    "exam_type": "N/A",
+    "academic_year": 2024,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE502",
+      "notes",
+      "demo"
+    ],
+    "file": "pdfs/os_revision_notes_2024_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-cn-pyq-2021",
+    "subject_id": "subject-cn",
+    "type": "pyq",
+    "title": "Computer Networks 2021 - May 2021 Internal - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "May 2021",
+    "exam_type": "internal",
+    "academic_year": 2021,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE503",
+      "2021",
+      "demo"
+    ],
+    "file": "pdfs/cn_pyq_2021_may_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-cn-pyq-2022",
+    "subject_id": "subject-cn",
+    "type": "pyq",
+    "title": "Computer Networks 2022 - Nov 2022 Semester End - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "Nov 2022",
+    "exam_type": "semester_end",
+    "academic_year": 2022,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE503",
+      "2022",
+      "demo"
+    ],
+    "file": "pdfs/cn_pyq_2022_nov_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-cn-pyq-2023",
+    "subject_id": "subject-cn",
+    "type": "pyq",
+    "title": "Computer Networks 2023 - Nov 2023 Semester End - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "Nov 2023",
+    "exam_type": "semester_end",
+    "academic_year": 2023,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE503",
+      "2023",
+      "demo"
+    ],
+    "file": "pdfs/cn_pyq_2023_nov_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-cn-pyq-2024",
+    "subject_id": "subject-cn",
+    "type": "pyq",
+    "title": "Computer Networks 2024 - May 2024 Supplementary - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "May 2024",
+    "exam_type": "supplementary",
+    "academic_year": 2024,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE503",
+      "2024",
+      "demo"
+    ],
+    "file": "pdfs/cn_pyq_2024_may_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-cn-notes-2024",
+    "subject_id": "subject-cn",
+    "type": "notes",
+    "title": "Computer Networks Unit Revision Notes - Synthetic Demo",
+    "description": "Original synthetic revision notes for demo navigation.",
+    "exam_session": "N/A",
+    "exam_type": "N/A",
+    "academic_year": 2024,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE503",
+      "notes",
+      "demo"
+    ],
+    "file": "pdfs/cn_revision_notes_2024_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-se-pyq-2021",
+    "subject_id": "subject-se",
+    "type": "pyq",
+    "title": "Software Engineering 2021 - May 2021 Internal - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "May 2021",
+    "exam_type": "internal",
+    "academic_year": 2021,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE601",
+      "2021",
+      "demo"
+    ],
+    "file": "pdfs/se_pyq_2021_may_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-se-pyq-2022",
+    "subject_id": "subject-se",
+    "type": "pyq",
+    "title": "Software Engineering 2022 - Nov 2022 Semester End - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "Nov 2022",
+    "exam_type": "semester_end",
+    "academic_year": 2022,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE601",
+      "2022",
+      "demo"
+    ],
+    "file": "pdfs/se_pyq_2022_nov_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-se-pyq-2023",
+    "subject_id": "subject-se",
+    "type": "pyq",
+    "title": "Software Engineering 2023 - Nov 2023 Semester End - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "Nov 2023",
+    "exam_type": "semester_end",
+    "academic_year": 2023,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE601",
+      "2023",
+      "demo"
+    ],
+    "file": "pdfs/se_pyq_2023_nov_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-se-pyq-2024",
+    "subject_id": "subject-se",
+    "type": "pyq",
+    "title": "Software Engineering 2024 - May 2024 Supplementary - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "May 2024",
+    "exam_type": "supplementary",
+    "academic_year": 2024,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE601",
+      "2024",
+      "demo"
+    ],
+    "file": "pdfs/se_pyq_2024_may_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-se-notes-2024",
+    "subject_id": "subject-se",
+    "type": "notes",
+    "title": "Software Engineering Unit Revision Notes - Synthetic Demo",
+    "description": "Original synthetic revision notes for demo navigation.",
+    "exam_session": "N/A",
+    "exam_type": "N/A",
+    "academic_year": 2024,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "CSE601",
+      "notes",
+      "demo"
+    ],
+    "file": "pdfs/se_revision_notes_2024_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-signals-pyq-2021",
+    "subject_id": "subject-signals",
+    "type": "pyq",
+    "title": "Signals and Systems 2021 - May 2021 Internal - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "May 2021",
+    "exam_type": "internal",
+    "academic_year": 2021,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "ECE501",
+      "2021",
+      "demo"
+    ],
+    "file": "pdfs/signals_pyq_2021_may_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-signals-pyq-2022",
+    "subject_id": "subject-signals",
+    "type": "pyq",
+    "title": "Signals and Systems 2022 - Nov 2022 Semester End - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "Nov 2022",
+    "exam_type": "semester_end",
+    "academic_year": 2022,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "ECE501",
+      "2022",
+      "demo"
+    ],
+    "file": "pdfs/signals_pyq_2022_nov_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-signals-pyq-2023",
+    "subject_id": "subject-signals",
+    "type": "pyq",
+    "title": "Signals and Systems 2023 - Nov 2023 Semester End - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "Nov 2023",
+    "exam_type": "semester_end",
+    "academic_year": 2023,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "ECE501",
+      "2023",
+      "demo"
+    ],
+    "file": "pdfs/signals_pyq_2023_nov_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-signals-pyq-2024",
+    "subject_id": "subject-signals",
+    "type": "pyq",
+    "title": "Signals and Systems 2024 - May 2024 Supplementary - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "May 2024",
+    "exam_type": "supplementary",
+    "academic_year": 2024,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "ECE501",
+      "2024",
+      "demo"
+    ],
+    "file": "pdfs/signals_pyq_2024_may_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-signals-notes-2024",
+    "subject_id": "subject-signals",
+    "type": "notes",
+    "title": "Signals and Systems Unit Revision Notes - Synthetic Demo",
+    "description": "Original synthetic revision notes for demo navigation.",
+    "exam_session": "N/A",
+    "exam_type": "N/A",
+    "academic_year": 2024,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "ECE501",
+      "notes",
+      "demo"
+    ],
+    "file": "pdfs/signals_revision_notes_2024_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-microprocessors-pyq-2021",
+    "subject_id": "subject-microprocessors",
+    "type": "pyq",
+    "title": "Microprocessors and Interfacing 2021 - May 2021 Internal - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "May 2021",
+    "exam_type": "internal",
+    "academic_year": 2021,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "ECE601",
+      "2021",
+      "demo"
+    ],
+    "file": "pdfs/microprocessors_pyq_2021_may_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-microprocessors-pyq-2022",
+    "subject_id": "subject-microprocessors",
+    "type": "pyq",
+    "title": "Microprocessors and Interfacing 2022 - Nov 2022 Semester End - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "Nov 2022",
+    "exam_type": "semester_end",
+    "academic_year": 2022,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "ECE601",
+      "2022",
+      "demo"
+    ],
+    "file": "pdfs/microprocessors_pyq_2022_nov_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-microprocessors-pyq-2023",
+    "subject_id": "subject-microprocessors",
+    "type": "pyq",
+    "title": "Microprocessors and Interfacing 2023 - Nov 2023 Semester End - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "Nov 2023",
+    "exam_type": "semester_end",
+    "academic_year": 2023,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "ECE601",
+      "2023",
+      "demo"
+    ],
+    "file": "pdfs/microprocessors_pyq_2023_nov_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-microprocessors-pyq-2024",
+    "subject_id": "subject-microprocessors",
+    "type": "pyq",
+    "title": "Microprocessors and Interfacing 2024 - May 2024 Supplementary - Synthetic Demo",
+    "description": "Original synthetic practice material; not an official or copied examination paper.",
+    "exam_session": "May 2024",
+    "exam_type": "supplementary",
+    "academic_year": 2024,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "ECE601",
+      "2024",
+      "demo"
+    ],
+    "file": "pdfs/microprocessors_pyq_2024_may_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  },
+  {
+    "id": "resource-microprocessors-notes-2024",
+    "subject_id": "subject-microprocessors",
+    "type": "notes",
+    "title": "Microprocessors and Interfacing Unit Revision Notes - Synthetic Demo",
+    "description": "Original synthetic revision notes for demo navigation.",
+    "exam_session": "N/A",
+    "exam_type": "N/A",
+    "academic_year": 2024,
+    "source_label": "ANVAY synthetic demo material",
+    "tags": [
+      "ECE601",
+      "notes",
+      "demo"
+    ],
+    "file": "pdfs/microprocessors_revision_notes_2024_synthetic.pdf",
+    "provenance": "admin_seeded",
+    "demo": true
+  }
+]

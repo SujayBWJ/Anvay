@@ -1,0 +1,1 @@
+The line spacing is too tight. Please use 1.5 spacing. Also, the page numbers should be centred in the footer. The table of contents needs to be generated automatically.

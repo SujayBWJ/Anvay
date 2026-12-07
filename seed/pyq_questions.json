@@ -1,0 +1,482 @@
+[
+  {
+    "resource_id": "resource-dbms-pyq-2021",
+    "page_ref": 1,
+    "question_text": "Explain the relational model and distinguish a relation from a tuple.",
+    "marks": 2,
+    "topic_id": "topic-dbms-relational-model",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2021",
+    "page_ref": 1,
+    "question_text": "For a library database, identify candidate keys for Book and Loan.",
+    "marks": 5,
+    "topic_id": "topic-dbms-relational-model",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2021",
+    "page_ref": 1,
+    "question_text": "Describe entity integrity and referential integrity with an example.",
+    "marks": 5,
+    "topic_id": "topic-dbms-relational-model",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2021",
+    "page_ref": 1,
+    "question_text": "Translate a selection and projection request into relational algebra.",
+    "marks": 5,
+    "topic_id": "topic-dbms-relational-algebra",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2021",
+    "page_ref": 2,
+    "question_text": "Explain how a join can be expressed with relational algebra operators.",
+    "marks": 5,
+    "topic_id": "topic-dbms-relational-algebra",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2021",
+    "page_ref": 2,
+    "question_text": "Write an SQL query listing customers with at least two completed orders.",
+    "marks": 5,
+    "topic_id": "topic-dbms-sql",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2021",
+    "page_ref": 2,
+    "question_text": "Use GROUP BY and HAVING to find departments above an average score.",
+    "marks": 5,
+    "topic_id": "topic-dbms-sql",
+    "review_status": "extracted"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2021",
+    "page_ref": 2,
+    "question_text": "Explain the difference between a correlated subquery and a join.",
+    "marks": 5,
+    "topic_id": "topic-dbms-sql",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2022",
+    "page_ref": 1,
+    "question_text": "Find the functional dependencies that violate 2NF in an enrolment relation.",
+    "marks": 10,
+    "topic_id": "topic-dbms-normalization",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2022",
+    "page_ref": 1,
+    "question_text": "Decompose a relation into 3NF and state whether it is lossless.",
+    "marks": 10,
+    "topic_id": "topic-dbms-normalization",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2022",
+    "page_ref": 1,
+    "question_text": "Explain the purpose of a transaction and the meaning of atomicity.",
+    "marks": 2,
+    "topic_id": "topic-dbms-transactions",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2022",
+    "page_ref": 1,
+    "question_text": "Apply a precedence graph test to decide if a schedule is conflict serializable.",
+    "marks": 10,
+    "topic_id": "topic-dbms-transactions",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2022",
+    "page_ref": 2,
+    "question_text": "Compare strict two-phase locking with timestamp ordering.",
+    "marks": 5,
+    "topic_id": "topic-dbms-transactions",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2022",
+    "page_ref": 2,
+    "question_text": "Show how a lost update occurs and give a locking-based prevention.",
+    "marks": 5,
+    "topic_id": "topic-dbms-transactions",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2022",
+    "page_ref": 2,
+    "question_text": "Explain the role of a write-ahead log during recovery.",
+    "marks": 5,
+    "topic_id": "topic-dbms-transactions",
+    "review_status": "extracted"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2022",
+    "page_ref": 2,
+    "question_text": "Distinguish a clustered index from a secondary index.",
+    "marks": 5,
+    "topic_id": "topic-dbms-indexing",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2023",
+    "page_ref": 1,
+    "question_text": "Estimate B+ tree search cost from a stated height and fan-out.",
+    "marks": 5,
+    "topic_id": "topic-dbms-indexing",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2023",
+    "page_ref": 1,
+    "question_text": "Choose an index for a range query and justify the choice.",
+    "marks": 5,
+    "topic_id": "topic-dbms-indexing",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2023",
+    "page_ref": 1,
+    "question_text": "Explain why a query optimizer compares alternative execution plans.",
+    "marks": 2,
+    "topic_id": "topic-dbms-indexing",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2023",
+    "page_ref": 1,
+    "question_text": "Choose between a table scan and index scan using selectivity.",
+    "marks": 10,
+    "topic_id": "topic-dbms-indexing",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2023",
+    "page_ref": 2,
+    "question_text": "Explain the difference between a primary key and a candidate key.",
+    "marks": 2,
+    "topic_id": "topic-dbms-relational-model",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2023",
+    "page_ref": 2,
+    "question_text": "Write a query using a left outer join to retain unmatched rows.",
+    "marks": 5,
+    "topic_id": "topic-dbms-sql",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2023",
+    "page_ref": 2,
+    "question_text": "Identify a partial dependency in a relation with a composite key.",
+    "marks": 5,
+    "topic_id": "topic-dbms-normalization",
+    "review_status": "extracted"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2024",
+    "page_ref": 1,
+    "question_text": "Explain how a checkpoint reduces database recovery work.",
+    "marks": 5,
+    "topic_id": "topic-dbms-transactions",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2024",
+    "page_ref": 1,
+    "question_text": "Test a schedule for view serializability using read-from relationships.",
+    "marks": 10,
+    "topic_id": "topic-dbms-transactions",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2024",
+    "page_ref": 1,
+    "question_text": "Compare a dense index with a sparse index for an ordered data file.",
+    "marks": 5,
+    "topic_id": "topic-dbms-indexing",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2024",
+    "page_ref": 1,
+    "question_text": "Explain how a hash index handles equality search and range queries.",
+    "marks": 5,
+    "topic_id": "topic-dbms-indexing",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2024",
+    "page_ref": 2,
+    "question_text": "Write a query that finds the second-highest distinct salary.",
+    "marks": 10,
+    "topic_id": "topic-dbms-sql",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2024",
+    "page_ref": 2,
+    "question_text": "Compare lossless decomposition with dependency preservation.",
+    "marks": 5,
+    "topic_id": "topic-dbms-normalization",
+    "review_status": "extracted"
+  },
+  {
+    "resource_id": "resource-dbms-pyq-2024",
+    "page_ref": 2,
+    "question_text": "Describe a buffer-management choice that can affect query performance.",
+    "marks": 5,
+    "topic_id": "topic-dbms-indexing",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2021",
+    "page_ref": 1,
+    "question_text": "Define a process and list information held in a process control block.",
+    "marks": 2,
+    "topic_id": "topic-os-processes",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2021",
+    "page_ref": 1,
+    "question_text": "Compare a process with a thread using address-space ownership.",
+    "marks": 5,
+    "topic_id": "topic-os-processes",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2021",
+    "page_ref": 1,
+    "question_text": "Draw process-state transitions for a preemptive operating system.",
+    "marks": 5,
+    "topic_id": "topic-os-processes",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2021",
+    "page_ref": 1,
+    "question_text": "Apply FCFS scheduling to four jobs and calculate average waiting time.",
+    "marks": 10,
+    "topic_id": "topic-os-scheduling",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2021",
+    "page_ref": 2,
+    "question_text": "Compare preemptive priority scheduling with round-robin scheduling.",
+    "marks": 5,
+    "topic_id": "topic-os-scheduling",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2021",
+    "page_ref": 2,
+    "question_text": "Explain how time quantum affects response time and switch overhead.",
+    "marks": 5,
+    "topic_id": "topic-os-scheduling",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2021",
+    "page_ref": 2,
+    "question_text": "Use shortest-remaining-time-first to find completion times for jobs.",
+    "marks": 10,
+    "topic_id": "topic-os-scheduling",
+    "review_status": "extracted"
+  },
+  {
+    "resource_id": "resource-os-pyq-2021",
+    "page_ref": 2,
+    "question_text": "State one cause of starvation and a technique that reduces it.",
+    "marks": 2,
+    "topic_id": "topic-os-scheduling",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2022",
+    "page_ref": 1,
+    "question_text": "Explain the critical-section problem and its correctness requirements.",
+    "marks": 5,
+    "topic_id": "topic-os-synchronization",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2022",
+    "page_ref": 1,
+    "question_text": "Use a semaphore to outline mutual exclusion for a shared counter.",
+    "marks": 5,
+    "topic_id": "topic-os-synchronization",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2022",
+    "page_ref": 1,
+    "question_text": "Compare a mutex with a counting semaphore.",
+    "marks": 5,
+    "topic_id": "topic-os-synchronization",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2022",
+    "page_ref": 1,
+    "question_text": "Show how a race condition can corrupt a shared queue.",
+    "marks": 5,
+    "topic_id": "topic-os-synchronization",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2022",
+    "page_ref": 2,
+    "question_text": "List the four necessary conditions for deadlock.",
+    "marks": 2,
+    "topic_id": "topic-os-deadlocks",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2022",
+    "page_ref": 2,
+    "question_text": "Apply a resource-allocation graph to identify a possible deadlock.",
+    "marks": 10,
+    "topic_id": "topic-os-deadlocks",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2022",
+    "page_ref": 2,
+    "question_text": "Use the safety algorithm to determine whether a system state is safe.",
+    "marks": 10,
+    "topic_id": "topic-os-deadlocks",
+    "review_status": "extracted"
+  },
+  {
+    "resource_id": "resource-os-pyq-2022",
+    "page_ref": 2,
+    "question_text": "Compare deadlock prevention with deadlock avoidance.",
+    "marks": 5,
+    "topic_id": "topic-os-deadlocks",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2023",
+    "page_ref": 1,
+    "question_text": "Translate a logical address to a physical address using a page table.",
+    "marks": 5,
+    "topic_id": "topic-os-paging",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2023",
+    "page_ref": 1,
+    "question_text": "Count page faults for a reference string using FIFO replacement.",
+    "marks": 10,
+    "topic_id": "topic-os-paging",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2023",
+    "page_ref": 1,
+    "question_text": "Explain Belady's anomaly and name a policy that avoids it.",
+    "marks": 5,
+    "topic_id": "topic-os-paging",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2023",
+    "page_ref": 1,
+    "question_text": "Compare paging with segmentation in allocation and fragmentation.",
+    "marks": 5,
+    "topic_id": "topic-os-paging",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2023",
+    "page_ref": 2,
+    "question_text": "Explain page-fault handling from trap to process restart.",
+    "marks": 5,
+    "topic_id": "topic-os-virtual-memory",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2023",
+    "page_ref": 2,
+    "question_text": "Use LRU replacement to count faults for a reference string.",
+    "marks": 10,
+    "topic_id": "topic-os-virtual-memory",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2023",
+    "page_ref": 2,
+    "question_text": "Describe the purpose of a translation lookaside buffer.",
+    "marks": 2,
+    "topic_id": "topic-os-virtual-memory",
+    "review_status": "extracted"
+  },
+  {
+    "resource_id": "resource-os-pyq-2024",
+    "page_ref": 1,
+    "question_text": "Explain how working-set control can limit thrashing.",
+    "marks": 5,
+    "topic_id": "topic-os-virtual-memory",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2024",
+    "page_ref": 1,
+    "question_text": "Compare contiguous and indexed file allocation.",
+    "marks": 5,
+    "topic_id": "topic-os-file-systems",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2024",
+    "page_ref": 1,
+    "question_text": "Describe information stored in a file control block.",
+    "marks": 2,
+    "topic_id": "topic-os-file-systems",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2024",
+    "page_ref": 1,
+    "question_text": "Explain how a free-space bitmap represents available disk blocks.",
+    "marks": 5,
+    "topic_id": "topic-os-file-systems",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2024",
+    "page_ref": 2,
+    "question_text": "Calculate head movement for a short disk queue using SCAN.",
+    "marks": 10,
+    "topic_id": "topic-os-file-systems",
+    "review_status": "reviewed"
+  },
+  {
+    "resource_id": "resource-os-pyq-2024",
+    "page_ref": 2,
+    "question_text": "Distinguish a hard link from a symbolic link.",
+    "marks": 2,
+    "topic_id": "topic-os-file-systems",
+    "review_status": "extracted"
+  },
+  {
+    "resource_id": "resource-os-pyq-2024",
+    "page_ref": 2,
+    "question_text": "Explain why journaling improves file-system recovery after a crash.",
+    "marks": 5,
+    "topic_id": "topic-os-file-systems",
+    "review_status": "reviewed"
+  }
+]

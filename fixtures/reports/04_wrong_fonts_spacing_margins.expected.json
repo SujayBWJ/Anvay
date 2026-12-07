@@ -1,0 +1,50 @@
+{
+  "fixture": "04_wrong_fonts_spacing_margins.docx",
+  "profile": "profile.final-year.json",
+  "expected": {
+    "R01": {
+      "status": "fail",
+      "why": "Section 1 uses 2.54 cm margins; section 2 uses the profile margins."
+    },
+    "R02": {
+      "status": "fail",
+      "why": "Body text uses Calibri 11 pt; another run uses the theme minorHAnsi font rather than an explicit profile font."
+    },
+    "R03": {
+      "status": "fail",
+      "why": "Body paragraphs use single spacing instead of 1.5 spacing."
+    },
+    "R04": {
+      "status": "pass",
+      "why": "Chapter titles use Heading 1 styles."
+    },
+    "R05": {
+      "status": "pass",
+      "why": "Chapter titles use decimal numbering."
+    },
+    "R06": {
+      "status": "pass",
+      "why": "Heading levels use the specified size, bold and case."
+    },
+    "R07": {
+      "status": "pass",
+      "why": "The footer contains a centred PAGE field."
+    },
+    "R08": {
+      "status": "pass",
+      "why": "All required sections appear in the required order."
+    },
+    "R09": {
+      "status": "pass",
+      "why": "Table of Contents contains a real TOC field."
+    },
+    "R10": {
+      "status": "pass",
+      "why": "All captions follow the required pattern."
+    }
+  },
+  "traps": [
+    "R01 must inspect every section, not just the final section.",
+    "R02 must resolve the minorHAnsi theme-font reference instead of ignoring it."
+  ]
+}

@@ -4,7 +4,7 @@
 
 ANVAY is a campus study and project-report platform designed for students, project guides, and department teams. It brings study resources and report preparation into one place: students can find papers and notes, check a report against a department profile, and keep project revisions and guide feedback organised.
 
-> **Repository status:** This repository currently contains the ANVAY frontend and product specifications. The FastAPI backend, Python report engine, seed data, and end-to-end fixture suite described below are part of the target system but are not included in this checkout. The frontend can be explored offline using its mock mode.
+> **Repository status:** This repository contains the React frontend, the FastAPI backend, the Python report engine, synthetic seed data and test fixtures. The frontend can run against the real API or offline in mock mode.
 
 ## What ANVAY is for
 
@@ -18,19 +18,19 @@ ANVAY is a campus study and project-report platform designed for students, proje
 
 | Area | Current status |
 | --- | --- |
-| Find, search, filters, resource details, and PDF preview | Frontend screens available; mock data works offline |
-| Report check, profile guide, result states, safe-fix details, and revision comparison | Frontend flow available; mock checks use canned responses |
+| Find, search, filters, resource details, and PDF preview | Working against the API and in mock mode |
+| Report check, profile guide, result states, safe-fix details, and revision comparison | Working against the API; mock checks use canned responses |
 | Projects, revisions, checklist, guide sharing, and dashboard | Frontend workflows available against the API adapter/mock |
-| Login and registration | UI entry points are present; full authentication screens are not implemented |
+| Login and registration | API available; the screens are not implemented, so the UI starts a guest session automatically |
 | Guide workspace and profile administration | Routes and product flows are specified; these screens are incomplete |
-| Topic insights, drafting, contributions, and moderation | Roadmap/build-step screens; not a complete implementation |
-| FastAPI service, report engine, database, seed/fixture data | Specified in the product documents; not included in this repository |
+| Topic insights, drafting, contributions, and moderation | API available behind `ENABLE_F4`, `ENABLE_F5` and `ENABLE_F7` (off by default); the screens are placeholders |
+| FastAPI service, report engine, database, seed/fixture data | Included under `backend/`, `seed/` and `fixtures/` |
 
 Mock mode is for demonstrating UI flows, not for processing real documents or storing real project data. The mock service returns sample results and does not generate a downloadable fixed DOCX.
 
-## Target system architecture
+## System architecture
 
-The product specification describes a four-part system:
+The system has four parts:
 
 ```text
 Student / guide / department browser
@@ -50,9 +50,40 @@ FastAPI REST API
 
 In the intended report-check flow, the API stores each upload as a revision, calls the report engine, and saves its check results. A safe fix creates another revision and is re-checked; it never overwrites the original. Guide-facing readiness is based on counts and checklist state, not private report text.
 
-The frontend's typed API client is in [`frontend/src/api/client.ts`](./frontend/src/api/client.ts). Its live mode targets the REST contract in [`prompts and context/ANVAY_CONTEXT.md`](./prompts%20and%20context/ANVAY_CONTEXT.md), including catalogue, profiles, projects, revisions, checks, and checklist endpoints. The corresponding API implementation is not present here.
+The frontend's typed API client is in [`frontend/src/api/client.ts`](./frontend/src/api/client.ts). Its live mode targets the REST contract in [`prompts and context/ANVAY_CONTEXT.md`](./prompts%20and%20context/ANVAY_CONTEXT.md), including catalogue, profiles, projects, revisions, checks, and checklist endpoints. The API implementation is in [`backend/app`](./backend/app).
 
-## Run the frontend demo
+## Run the full app
+
+### Requirements
+
+- Python 3.11 or newer, `make`, Node.js 20 LTS or newer, and npm
+
+### Backend
+
+From the repository root, ideally inside a virtual environment:
+
+```bash
+pip install -r backend/requirements-app.txt -r backend/requirements-engine.txt
+cp .env.example .env    # then set DEMO_PASSWORD to create the demo accounts
+make seed               # creates or updates the database, then loads the demo data
+make dev                # http://localhost:8000
+```
+
+`make seed` is safe to run again. With `DEMO_PASSWORD` set it also creates `student@demo.local`, `guide@demo.local` and `admin@demo.local`; until the login screen exists these can only be used through the API.
+
+### Frontend
+
+In a second terminal:
+
+```bash
+cd frontend
+npm ci
+npm run dev             # http://localhost:5173
+```
+
+The frontend uses the API at `http://localhost:8000` unless `VITE_USE_MOCK=true` is set.
+
+## Run the frontend only (mock mode)
 
 ### Requirements
 
@@ -81,13 +112,16 @@ npm run dev
 
 Vite serves the frontend at `http://localhost:5173`. No backend is required in mock mode.
 
-### Connect to a backend
-
-Set `VITE_USE_MOCK=false` and point `VITE_API_BASE` at an available ANVAY API, for example `http://localhost:8000`. The frontend sends requests under `/api` with credentials included. **This repository does not include that API server**, so live mode requires a separately provided backend that implements the contract in the project context document.
-
 ## Development commands
 
-Run these commands from `frontend/`:
+From the repository root:
+
+```bash
+make test    # API and report engine tests
+make lint    # Ruff
+```
+
+From `frontend/`:
 
 ```powershell
 npm run test    # Vitest and Testing Library

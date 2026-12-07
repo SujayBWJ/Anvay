@@ -17,7 +17,7 @@ The allowed dependency list in `fixtures/requirements.txt` includes pytest and P
 
 Use the commands specified by the Part 4 prompt/context, in separate terminals where a service must keep running:
 
-1. Load the seed data from the repository root: `python -m app.seed`.
+1. Create the database and load the seed data from the repository root: `make seed`.
 2. Start the backend: `make dev`.
 3. Start the frontend: `cd frontend`, then `npm install`, then `npm run dev`.
 

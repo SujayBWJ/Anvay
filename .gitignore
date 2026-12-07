@@ -1,3 +1,18 @@
+# Local database and uploaded files; these can contain student reports
+*.db
+*.db-*
+/storage/
+/backend/storage/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+/tests/e2e/artifacts/
+
 # Dependencies and generated output
 **/node_modules/
 **/dist/

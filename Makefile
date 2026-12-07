@@ -5,12 +5,12 @@ dev:
 	cd backend && uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 
 test:
-	pytest backend/app -q
+	cd backend && python -m pytest app report_engine -q
 
 lint:
-	ruff check backend/app
+	ruff check backend/app backend/report_engine
 
-seed:
+seed: migrate
 	cd backend && python -m app.seed
 
 migrate:

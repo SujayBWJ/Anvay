@@ -21,7 +21,15 @@ from app.models import (
 )
 from app.schemas import CheckResult, CheckRun, CheckSummary, Profile
 from app.schemas import Project as ProjectSchema
-from app.services.engine_adapter import RULE_CATALOGUE
+from app.services.engine_adapter import RULE_CATALOGUE as ENGINE_RULE_CATALOGUE
+
+if isinstance(ENGINE_RULE_CATALOGUE, dict):
+    RULE_CATALOGUE = ENGINE_RULE_CATALOGUE
+else:
+    RULE_CATALOGUE = {
+        str(item["rule_id"]): str(item["name"])
+        for item in ENGINE_RULE_CATALOGUE
+    }
 
 
 def problem(status_code: int = 404) -> AppError:

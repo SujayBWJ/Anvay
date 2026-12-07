@@ -27,7 +27,7 @@ from app.models import (
 )
 from app.security.sessions import SESSION_COOKIE_NAME, hash_session_token
 from app.storage import LocalDiskStorage
-from app.tests.conftest import add_user
+from app.tests.conftest import TEST_PROFILE_RULES, add_user
 
 
 def _docx() -> bytes:
@@ -146,7 +146,7 @@ def test_profile_update_does_not_change_pinned_project_or_old_check(api) -> None
     body = {
         "name": "Version two",
         "institution_id": str(api.ids["institution"]),
-        "rules": {"page": {"size": "A4"}},
+        "rules": TEST_PROFILE_RULES,
         "required_sections": ["Abstract"],
     }
     update = client.put(f"/api/report-profiles/{api.ids['profile']}", json=body)

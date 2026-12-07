@@ -19,12 +19,14 @@ def _error(response, status_code: int, code: str | None = None) -> None:
 
 
 def test_health_and_features_are_public(api, monkeypatch) -> None:
+    from app.services.engine_adapter import ENGINE_KIND
+
     response = api.client.get("/api/health")
     assert response.status_code == 200
     assert response.json() == {
         "status": "ok",
         "db": "ok",
-        "engine": "fake",
+        "engine": ENGINE_KIND,
         "llm": "not_configured",
     }
 

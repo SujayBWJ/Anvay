@@ -9,13 +9,26 @@ from app.models import (
     ReportRevision,
 )
 from app.security.sessions import SESSION_COOKIE_NAME
+from app.tests.conftest import TEST_PROFILE_RULES
 
 
 def _docx() -> bytes:
     buffer = BytesIO()
     with ZipFile(buffer, "w", compression=ZIP_DEFLATED) as archive:
         archive.writestr("[Content_Types].xml", "<Types/>")
-        archive.writestr("word/document.xml", "<document/>")
+        archive.writestr(
+            "word/document.xml",
+            (
+                '<w:document xmlns:w="http://schemas.openxmlformats.org/'
+                'wordprocessingml/2006/main"><w:body><w:p><w:r><w:t>'
+                "Original report text"
+                "</w:t></w:r></w:p><w:sectPr>"
+                '<w:pgSz w:w="12240" w:h="15840"/>'
+                '<w:pgMar w:top="1440" w:bottom="1440" w:left="1440" '
+                'w:right="1440" w:header="720" w:footer="720" w:gutter="0"/>'
+                "</w:sectPr></w:body></w:document>"
+            ),
+        )
     return buffer.getvalue()
 
 
@@ -55,7 +68,7 @@ def test_profiles_require_sessions_and_admins_can_create_versions(api) -> None:
     body = {
         "name": "New profile",
         "institution_id": str(api.ids["institution"]),
-        "rules": {},
+        "rules": TEST_PROFILE_RULES,
         "required_sections": ["Abstract"],
     }
     _assert_error(client.post("/api/report-profiles", json=body), 403, "forbidden")

@@ -37,6 +37,32 @@ from app.storage import LocalDiskStorage
 
 PDF_BYTES = b"%PDF-1.4\n% test document\n"
 TEST_PASSWORD = "valid-test-password"
+TEST_PROFILE_RULES = {
+    "page": {
+        "size": "A4",
+        "margins_cm": {"top": 2.5, "bottom": 2.5, "left": 3.5, "right": 2.5},
+    },
+    "body": {
+        "font": "Times New Roman",
+        "size_pt": 12,
+        "line_spacing": 1.5,
+        "space_after_pt": 6,
+    },
+    "headings": {
+        "numbering": "decimal",
+        "levels": {
+            "1": {"size_pt": 16, "bold": True, "case": "upper"},
+            "2": {"size_pt": 14, "bold": True, "case": "title"},
+            "3": {"size_pt": 12, "bold": True, "case": "title"},
+        },
+    },
+    "page_numbers": {"required": True, "position": "footer_center"},
+    "toc": {"required": True, "as_field": True},
+    "captions": {
+        "figure": "Figure {chapter}.{n}: {text}",
+        "table": "Table {chapter}.{n}: {text}",
+    },
+}
 
 
 def add_user(
@@ -179,7 +205,7 @@ def api(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> SimpleNamespace:
             name="Test Profile",
             institution_id=institution.id,
             version=1,
-            rules_json={},
+            rules_json=TEST_PROFILE_RULES,
             sections_json=["Abstract", "Introduction"],
             is_active=True,
         )

@@ -37,7 +37,8 @@ def test_fixture_suite() -> None:
         exp_path = docx_path.with_suffix(".expected.json")
         if not exp_path.exists():
             continue
-        expected_map = json.loads(exp_path.read_text(encoding="utf-8"))
+        expected = json.loads(exp_path.read_text(encoding="utf-8"))["expected"]
+        expected_map = {rule_id: item["status"] for rule_id, item in expected.items()}
         report = check_report(docx_path, profile)
         actual_map = {r["rule_id"]: r["status"] for r in report["results"]}
 
@@ -50,3 +51,9 @@ def test_fixture_suite() -> None:
 
     assert not false_passes, "False passes detected:\n" + "\n".join(false_passes)
     assert not mismatches, "Fixture mismatches:\n" + "\n".join(mismatches)
+
+
+def test_long_fixture_has_exactly_two_caption_defects() -> None:
+    report = check_report(FIXTURES_DIR / "05_long_with_figures.docx", _load_fixture_profile())
+    captions = next(r for r in report["results"] if r["rule_id"] == "R10")
+    assert captions["detail"].startswith("2 caption issue(s)")

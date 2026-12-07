@@ -28,8 +28,8 @@ def check(model: DocModel, profile: Profile) -> RuleResult:
             status="cannot_check",
             location_ref=None,
             detail=(
-                "Headings use Word multilevel auto-numbering (w:numPr / abstractNum) "
-                "which cannot be reliably simulated without Word layout."
+                "Headings use a custom Word automatic-numbering scheme "
+                "that cannot be worked out reliably without Word."
             ),
         )
 
@@ -38,9 +38,22 @@ def check(model: DocModel, profile: Profile) -> RuleResult:
     numbered: list[tuple[list[int], str, str]] = []  # (parts, style_kind, location)
     style_kinds: set[str] = set()
     unnumbered_chapters = 0
+    errors: list[str] = []
+    locs: list[str] = []
 
     for p in headings:
-        text = p.text.strip()
+        text = p.numbered_text
+        typed = p.text.strip()
+        typed_dec = _DECIMAL_RE.match(typed)
+        if p.is_pseudo_heading and not p.number_label and (_CHAPTER_RE.match(typed) or typed_dec):
+            errors.append(f"Number is typed into ordinary text, not a heading, at {p.location_str()}")
+            locs.append(p.location_str())
+        elif p.number_label and (
+            _CHAPTER_RE.match(typed)
+            or (typed_dec and typed_dec.group(1) == p.number_label.rstrip(".):"))
+        ):
+            errors.append(f"Heading has both an automatic and a typed number at {p.location_str()}")
+            locs.append(p.location_str())
         m_ch = _CHAPTER_RE.match(text)
         m_dec = _DECIMAL_RE.match(text)
         if m_ch:
@@ -76,9 +89,6 @@ def check(model: DocModel, profile: Profile) -> RuleResult:
             location_ref=None,
             detail="No numbered chapter/section headings found (only unnumbered front/back matter).",
         )
-
-    errors: list[str] = []
-    locs: list[str] = []
 
     # Check mixed level-1 styles (e.g. mixing "1. Intro" and "2 Method" or "Chapter 1")
     if "dot_suffix" in style_kinds and "decimal" in style_kinds:

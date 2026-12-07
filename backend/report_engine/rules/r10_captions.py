@@ -29,6 +29,10 @@ def _compile_caption_pattern(template: str) -> tuple[re.Pattern[str], bool]:
     return re.compile("".join(regex_parts)), uses_chapter
 
 
+_FIGURE_LABEL_RE = re.compile(r"^fig(?:ure|\.|\b)", re.IGNORECASE)
+_TABLE_LABEL_RE = re.compile(r"^table\b", re.IGNORECASE)
+
+
 def _find_adjacent_caption(
     elements: list[DocElement],
     idx: int,
@@ -37,6 +41,7 @@ def _find_adjacent_caption(
     """Look for a caption paragraph immediately after or immediately before an element."""
     # Prefer below for figures, above for tables, but accept either adjacent non-empty paragraph
     search_orders = ([1, -1] if kind == "figure" else [-1, 1])
+    other_label = _TABLE_LABEL_RE if kind == "figure" else _FIGURE_LABEL_RE
 
     for direction in search_orders:
         pos = idx + direction
@@ -49,7 +54,7 @@ def _find_adjacent_caption(
                     pos += direction
                     steps += 1
                     continue
-                if p.is_caption:
+                if p.is_caption and not other_label.match(p.text.strip()):
                     return p
                 break
             elif el.kind in ("table", "figure"):

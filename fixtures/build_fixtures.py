@@ -61,7 +61,7 @@ EXPECTED = {
         "R07": ("fail", "The footer has no PAGE field."),
         "R08": ("pass", "All required section names appear in the required order."),
         "R09": ("fail", "The words 'Table of Contents' are typed; there is no TOC field."),
-        "R10": ("pass", "The two captions use the required Figure 1.1 and Table 1.1 patterns.")},
+        "R10": ("pass", "The two captions use the required Figure 3.1 and Table 3.1 patterns.")},
     "03_missing_sections": {
         "R01": ("pass", "All sections use the profile margins."),
         "R02": ("pass", "Body text uses Times New Roman 12 pt."),
@@ -181,6 +181,11 @@ def heading(doc: Document, text: str, level: int, num_id: int, numbered: bool = 
     p.add_run(text.upper() if level == 1 else text)
 
 
+def front_heading(doc: Document, text: str) -> None:
+    # The profile wants uppercase level-1 headings; only the hand-formatted report ignores that.
+    doc.add_heading(text if doc._anvay_mode == "hand" else text.upper(), 1)
+
+
 def add_toc(doc: Document) -> None:
     p = doc.add_paragraph(); field(p, ' TOC \\o "1-3" \\h \\z \\u ')
 
@@ -195,18 +200,18 @@ def report_shell(name: str, mode: str) -> Document:
     doc.add_page_break()
     for section in ("Certificate", "Declaration", "Acknowledgement", "Abstract"):
         if mode == "missing" and section == "Declaration": continue
-        doc.add_heading(section, 1); body(doc)
+        front_heading(doc, section); body(doc)
     if mode == "missing":
         # Deliberately out of profile order; also omit Declaration and List of Tables.
-        doc.add_heading("List of Figures", 1)
-        doc.add_heading("Acknowledgement", 1)
-    doc.add_heading("Table of Contents", 1)
+        front_heading(doc, "List of Figures")
+        front_heading(doc, "Acknowledgement")
+    front_heading(doc, "Table of Contents")
     if mode in ("compliant", "wrong", "long"):
         add_toc(doc)
     else:
         body(doc, "Table of Contents")
-    doc.add_heading("List of Figures", 1)
-    if mode != "missing": doc.add_heading("List of Tables", 1)
+    front_heading(doc, "List of Figures")
+    if mode != "missing": front_heading(doc, "List of Tables")
     doc.add_page_break()
     if mode == "wrong":
         # Add a second section with correct margins to make a last-section-only check incorrect.
@@ -214,43 +219,44 @@ def report_shell(name: str, mode: str) -> Document:
         sec = doc.sections[-1]; sec.top_margin = Cm(2.5); sec.bottom_margin = Cm(2.5); sec.left_margin = Cm(3.5); sec.right_margin = Cm(2.5)
     if mode == "long":
         doc.add_section()
+        chapter = 0
         for i in range(40):
             doc.add_page_break()
             if i in (4, 11, 18, 25, 32, 38):
-                heading(doc, f"Figure chapter {i+1}", 1, num_id)
+                chapter += 1; heading(doc, "Synthetic Results", 1, num_id)
                 # Tiny deterministic PNG embedded six times.
                 png = base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jzWQAAAAASUVORK5CYII=")
                 doc.add_picture(BytesIO(png), width=Inches(1))
                 if i == 38: body(doc, "The sixth synthetic figure appears here without a caption.")
-                else: doc.add_paragraph(f"Figure {i//7+1}.1: Synthetic chart illustrating the example.")
+                else: doc.add_paragraph(f"Figure {chapter}.1: Synthetic chart illustrating the example.")
             elif i in (8, 17, 26, 35):
-                caption = "Table 4.9: Synthetic sample values (intentionally mis-numbered)." if i == 35 else f"Table {i//9+1}.1: Synthetic sample values."
+                caption = f"Table {chapter}.9: Synthetic sample values (intentionally mis-numbered)." if i == 35 else f"Table {chapter}.1: Synthetic sample values."
                 doc.add_paragraph(caption)
                 table = doc.add_table(rows=2, cols=2); table.cell(0,0).text="Item"; table.cell(0,1).text="Value"; table.cell(1,0).text="Sample"; table.cell(1,1).text="1"
             else:
-                heading(doc, f"Chapter {i+1}: Synthetic Analysis", 1, num_id)
+                chapter += 1; heading(doc, "Introduction" if chapter == 1 else "Synthetic Analysis", 1, num_id)
                 body(doc)
     else:
         if mode == "hand":
-            p = doc.add_paragraph(); p.add_run("Chapter 1: Introduction").bold = True
-            p.paragraph_format.tab_stops.add_tab_stop(Inches(0.5)); p.add_run("\tThis paragraph uses a tab instead of a first-line indent.")
-            p2 = doc.add_paragraph("A paragraph whose style reference is intentionally absent.")
+            heading(doc, "Chapter 1: Introduction", 1, num_id, bad=True)
+            body(doc, "\tThis paragraph uses a tab instead of a first-line indent.")
+            p2 = doc.add_paragraph(); r2 = p2.add_run("A paragraph whose style reference is intentionally absent."); r2.font.name = "Calibri"; r2.font.size = Pt(11)
             ppr = p2._p.get_or_add_pPr(); ps = OxmlElement("w:pStyle"); ps.set(qn("w:val"), "StyleThatDoesNotExist"); ppr.insert(0, ps)
             body(doc)
             for chapter in ("Chapter 2: Design", "Chapter 3: Evaluation"):
                 p = doc.add_paragraph(); r = p.add_run(chapter); r.bold = True; r.font.name = "Calibri"; r.font.size = Pt(13); body(doc)
         else:
-            heading(doc, "Introduction", 1, num_id, numbered=(mode != "missing"))
+            heading(doc, "Introduction", 1, num_id)
             if mode == "wrong": body(doc, theme=True)
             else: body(doc)
             heading(doc, "Project Context", 2, num_id); body(doc)
             heading(doc, "Method", 3, num_id); body(doc)
             heading(doc, "Design", 1, num_id); body(doc)
             heading(doc, "Evaluation", 1, num_id); body(doc)
-        doc.add_paragraph("Figure 1.1: Synthetic system overview.")
+        doc.add_paragraph("Figure 3.1: Synthetic system overview.")
         table = doc.add_table(rows=2, cols=2); table.cell(0,0).text="Measure"; table.cell(0,1).text="Value"; table.cell(1,0).text="Example"; table.cell(1,1).text="1"
-        doc.add_paragraph("Table 1.1: Synthetic example values.")
-    doc.add_heading("References", 1)
+        doc.add_paragraph("Table 3.1: Synthetic example values.")
+    front_heading(doc, "References")
     body(doc, "References are fictional placeholders written for this synthetic fixture.")
     return doc
 

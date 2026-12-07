@@ -487,6 +487,10 @@ def _fix_r07_page_numbers(
                 updated_sections += 1
                 continue
 
+        if default_ref is None and idx > 0:
+            # No reference of its own: this section already shows the previous section's part
+            continue
+
         # Create a new footer/header part
         part_num = idx + 1
         while f"word/{area}_anvay_{part_num}.xml" in existing_parts or f"word/{area}_anvay_{part_num}.xml" in extra_parts:

@@ -5,11 +5,14 @@ from __future__ import annotations
 from pathlib import Path
 
 from docx import Document
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
 from docx.shared import Cm, Pt
 from lxml import etree
 
-from report_engine import RULE_CATALOGUE, check_report
+from report_engine import RULE_CATALOGUE, check_report, fix_report
+from report_engine.model import build_model
 from report_engine.styles import W
 from report_engine.tests._builders import (
     SAMPLE_PROFILE,
@@ -250,3 +253,141 @@ def test_theme_font_resolution_and_tab_indent(tmp_path: Path) -> None:
     rewrite_zip_part(p, "word/styles.xml", _use_theme_font)
     by = _by_rule(check_report(p, SAMPLE_PROFILE))
     assert by["R02"]["status"] == "pass"
+
+
+def _add_numbering(doc: Document, level_texts: list[str], fmt: str = "decimal") -> str:
+    """Add an automatic-numbering scheme and return its numId."""
+    numbering = doc.part.numbering_part.element
+    abstract = OxmlElement("w:abstractNum")
+    abstract.set(qn("w:abstractNumId"), "900")
+    for ilvl, text in enumerate(level_texts):
+        lvl = OxmlElement("w:lvl")
+        lvl.set(qn("w:ilvl"), str(ilvl))
+        for tag, val in (("w:start", "1"), ("w:numFmt", fmt), ("w:lvlText", text)):
+            el = OxmlElement(tag)
+            el.set(qn("w:val"), val)
+            lvl.append(el)
+        abstract.append(lvl)
+    numbering.append(abstract)
+    num = OxmlElement("w:num")
+    num.set(qn("w:numId"), "900")
+    ref = OxmlElement("w:abstractNumId")
+    ref.set(qn("w:val"), "900")
+    num.append(ref)
+    numbering.append(num)
+    return "900"
+
+
+def _set_num_pr(ppr: etree._Element, num_id: str, ilvl: int) -> None:
+    num_pr = OxmlElement("w:numPr")
+    for tag, val in (("w:ilvl", str(ilvl)), ("w:numId", num_id)):
+        el = OxmlElement(tag)
+        el.set(qn("w:val"), val)
+        num_pr.append(el)
+    ppr.append(num_pr)
+
+
+def _auto_numbered_report(path: Path, headings: list[tuple[str, int]], **scheme: str) -> Path:
+    doc = Document()
+    num_id = _add_numbering(doc, ["%1", "%1.%2"], **scheme)
+    for text, level in headings:
+        heading = doc.add_heading(text, level=level)
+        _set_num_pr(heading._p.get_or_add_pPr(), num_id, level - 1)
+        doc.add_paragraph("Body text that follows the heading in this short sample report.")
+    doc.save(path)
+    return path
+
+
+def test_r05_automatic_numbering(tmp_path: Path) -> None:
+    good = _auto_numbered_report(
+        tmp_path / "auto.docx", [("INTRODUCTION", 1), ("Scope", 2), ("DESIGN", 1), ("Layout", 2)]
+    )
+    labels = [p.number_label for p in build_model(good).paragraphs if p.is_real_heading]
+    assert labels == ["1", "1.1", "2", "2.1"]
+    assert _by_rule(check_report(good, SAMPLE_PROFILE))["R05"]["status"] == "pass"
+
+    orphan = _auto_numbered_report(tmp_path / "orphan.docx", [("Scope", 2), ("INTRODUCTION", 1)])
+    assert _by_rule(check_report(orphan, SAMPLE_PROFILE))["R05"]["status"] == "fail"
+
+    doubled = _auto_numbered_report(tmp_path / "doubled.docx", [("CHAPTER 1: INTRODUCTION", 1)])
+    assert _by_rule(check_report(doubled, SAMPLE_PROFILE))["R05"]["status"] == "fail"
+
+    # A scheme that is not plain decimal stays unresolved instead of being guessed
+    roman = _auto_numbered_report(tmp_path / "roman.docx", [("INTRODUCTION", 1)], fmt="upperRoman")
+    assert _by_rule(check_report(roman, SAMPLE_PROFILE))["R05"]["status"] == "cannot_check"
+
+
+def test_r05_numbering_inherited_from_heading_style(tmp_path: Path) -> None:
+    doc = Document()
+    num_id = _add_numbering(doc, ["%1", "%1.%2"])
+    for level in (1, 2):
+        _set_num_pr(doc.styles[f"Heading {level}"].element.get_or_add_pPr(), num_id, level - 1)
+    for text, level in (("INTRODUCTION", 1), ("Scope", 2), ("DESIGN", 1)):
+        doc.add_heading(text, level=level)
+    path = tmp_path / "style_numbering.docx"
+    doc.save(path)
+    labels = [p.number_label for p in build_model(path).paragraphs if p.is_real_heading]
+    assert labels == ["1", "1.1", "2"]
+    assert _by_rule(check_report(path, SAMPLE_PROFILE))["R05"]["status"] == "pass"
+
+
+def test_r05_numbers_typed_into_normal_text_fail(tmp_path: Path) -> None:
+    doc = Document()
+    for title in ("Chapter 1: Introduction", "Chapter 2: Design"):
+        doc.add_paragraph().add_run(title).bold = True
+    path = tmp_path / "typed.docx"
+    doc.save(path)
+    assert _by_rule(check_report(path, SAMPLE_PROFILE))["R05"]["status"] == "fail"
+
+
+def test_r04_cover_page_is_not_a_fake_heading(tmp_path: Path) -> None:
+    path = build_compliant_docx(tmp_path / "cover.docx")
+    doc = Document(path)
+    first = doc.paragraphs[0]
+    first.insert_paragraph_before("My Project Report", style="Title")
+    first.insert_paragraph_before().add_run("DEPARTMENT OF COMPUTER SCIENCE").bold = True
+    first.insert_paragraph_before().add_run().add_break(WD_BREAK.PAGE)
+    doc.save(path)
+    by = _by_rule(check_report(path, SAMPLE_PROFILE))
+    assert by["R04"]["status"] == "pass"
+    assert by["R06"]["status"] == "pass"
+
+    # The same bold line after the cover page is still reported
+    first.insert_paragraph_before().add_run("PREFACE").bold = True
+    doc.save(path)
+    assert _by_rule(check_report(path, SAMPLE_PROFILE))["R04"]["status"] == "fail"
+
+
+def test_r07_later_sections_inherit_the_footer(tmp_path: Path) -> None:
+    path = build_compliant_docx(tmp_path / "linked.docx")
+    doc = Document(path)
+    doc.add_section()
+    doc.save(path)
+    assert _by_rule(check_report(path, SAMPLE_PROFILE))["R07"]["status"] == "pass"
+
+    doc.sections[1].footer.is_linked_to_previous = False  # own, empty footer
+    doc.save(path)
+    assert _by_rule(check_report(path, SAMPLE_PROFILE))["R07"]["status"] == "fail"
+
+
+def test_r07_fix_keeps_later_sections_linked(tmp_path: Path) -> None:
+    path = build_compliant_docx(tmp_path / "unnumbered.docx", include_page_num=False)
+    doc = Document(path)
+    doc.sections[0].footer.paragraphs[0].text = "Department footer"
+    doc.add_section()
+    doc.save(path)
+    fixed = tmp_path / "fixed.docx"
+    fix_report(path, fixed, SAMPLE_PROFILE)
+    assert _by_rule(check_report(fixed, SAMPLE_PROFILE))["R07"]["status"] == "pass"
+    assert Document(fixed).sections[1].footer.is_linked_to_previous
+
+
+def test_r10_table_ignores_a_neighbouring_figure_caption(tmp_path: Path) -> None:
+    path = build_compliant_docx(tmp_path / "neighbour.docx", include_figure_and_table=False)
+    doc = Document(path)
+    add_dummy_drawing(doc.add_paragraph())
+    doc.add_paragraph("Figure 2.1: Overview", style="Caption")
+    doc.add_table(rows=1, cols=1)
+    doc.add_paragraph("Table 2.1: Values", style="Caption")
+    doc.save(path)
+    assert _by_rule(check_report(path, SAMPLE_PROFILE))["R10"]["status"] == "pass"

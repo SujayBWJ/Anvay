@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 import zipfile
 from dataclasses import dataclass, field
+from itertools import pairwise
 from pathlib import Path
 from typing import Any
 
@@ -86,11 +87,16 @@ class ParagraphInfo:
     is_caption: bool = False
     is_code: bool = False
     is_body: bool = False
-    has_num_pr: bool = False
-    num_id: str | None = None
-    ilvl: int | None = None
+    number_label: str | None = None  # number Word displays, e.g. "1.1"
+    numbering_unresolved: bool = False
     has_drawing: bool = False
     nearest_heading: str | None = None
+
+    @property
+    def numbered_text(self) -> str:
+        """Text as displayed, including any automatic number."""
+        text = self.text.strip()
+        return f"{self.number_label} {text}" if self.number_label else text
 
     def location_str(self) -> str:
         snippet = self.text.strip().replace("\n", " ")[:40]
@@ -424,38 +430,120 @@ def _parse_section(
     )
 
 
-def _has_multilevel_numbering(numbering_xml: bytes | None) -> set[str]:
-    """Return numIds whose abstractNum defines multi-level auto-numbering."""
-    if not numbering_xml:
-        return set()
-    parser = etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False)
-    try:
-        root = etree.fromstring(numbering_xml, parser=parser)
-    except etree.XMLSyntaxError:
-        return set()
+@dataclass
+class _NumLevel:
+    start: int
+    fmt: str
+    text: str
+    has_restart: bool
+    style_id: str | None
 
-    complex_abstracts: set[str] = set()
-    for abs_el in root.findall(f"{W}abstractNum"):
-        abs_id = abs_el.get(f"{W}abstractNumId")
-        if not abs_id:
-            continue
-        multi = abs_el.find(f"{W}multiLevelType")
-        lvls = abs_el.findall(f"{W}lvl")
-        if (multi is not None and multi.get(f"{W}val") in ("multilevel", "hybridMultilevel")) or len(lvls) > 1:
-            # Check if any level uses decimal/roman numbering (not just bullets)
-            for lvl in lvls:
-                fmt = lvl.find(f"{W}numFmt")
-                if fmt is not None and fmt.get(f"{W}val") not in ("bullet", "none"):
-                    complex_abstracts.add(abs_id)
-                    break
 
-    complex_nums: set[str] = set()
-    for num_el in root.findall(f"{W}num"):
-        num_id = num_el.get(f"{W}numId")
-        abs_ref = num_el.find(f"{W}abstractNumId")
-        if num_id and abs_ref is not None and abs_ref.get(f"{W}val") in complex_abstracts:
-            complex_nums.add(num_id)
-    return complex_nums
+@dataclass
+class _NumDef:
+    abstract_id: str
+    levels: dict[int, _NumLevel]
+    has_override: bool
+
+
+class NumberingResolver:
+    """Works out the numbers Word displays for plain decimal automatic numbering.
+
+    Only schemes such as 1 / 1.1 / 1.1.1 (optionally "Chapter 1") are resolved. Anything
+    else is reported as unresolved so that callers can answer cannot_check.
+    """
+
+    def __init__(self, numbering_xml: bytes | None, resolver: StyleResolver) -> None:
+        self._resolver = resolver
+        self._nums: dict[str, _NumDef] = {}
+        self._counters: dict[str, dict[int, int]] = {}
+        if numbering_xml:
+            self._parse(numbering_xml)
+
+    def _parse(self, numbering_xml: bytes) -> None:
+        parser = etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False)
+        try:
+            root = etree.fromstring(numbering_xml, parser=parser)
+        except etree.XMLSyntaxError:
+            return
+
+        def _val(parent: etree._Element, tag: str) -> str | None:
+            el = parent.find(f"{W}{tag}")
+            return el.get(f"{W}val") if el is not None else None
+
+        abstracts: dict[str, dict[int, _NumLevel]] = {}
+        for abs_el in root.findall(f"{W}abstractNum"):
+            levels: dict[int, _NumLevel] = {}
+            for lvl in abs_el.findall(f"{W}lvl"):
+                ilvl = lvl.get(f"{W}ilvl") or ""
+                if not ilvl.isdigit():
+                    continue
+                start = _val(lvl, "start") or "0"
+                levels[int(ilvl)] = _NumLevel(
+                    start=int(start) if start.isdigit() else 0,
+                    fmt=_val(lvl, "numFmt") or "decimal",
+                    text=_val(lvl, "lvlText") or "",
+                    has_restart=lvl.find(f"{W}lvlRestart") is not None,
+                    style_id=_val(lvl, "pStyle"),
+                )
+            abstracts[abs_el.get(f"{W}abstractNumId") or ""] = levels
+
+        for num_el in root.findall(f"{W}num"):
+            num_id = num_el.get(f"{W}numId")
+            abstract_id = _val(num_el, "abstractNumId")
+            if num_id and abstract_id is not None:
+                self._nums[num_id] = _NumDef(
+                    abstract_id=abstract_id,
+                    levels=abstracts.get(abstract_id, {}),
+                    has_override=num_el.find(f"{W}lvlOverride") is not None,
+                )
+
+    def next_label(self, p_el: etree._Element, style_id: str | None) -> tuple[str | None, bool]:
+        """Advance the counters for a paragraph; return (displayed number, unresolved)."""
+        num_id, ilvl = self._resolver.resolve_numbering(p_el, style_id)
+        if num_id is None or num_id == "0":
+            return None, False
+        definition = self._nums.get(num_id)
+        if definition is None or not definition.levels:
+            return None, True
+        if ilvl is None:
+            ilvl = next(
+                (i for i, lv in definition.levels.items() if style_id and lv.style_id == style_id), 0
+            )
+        level = definition.levels.get(ilvl)
+        if level is None:
+            return None, True
+
+        counters = self._counters.setdefault(definition.abstract_id, {})
+        counters[ilvl] = counters[ilvl] + 1 if ilvl in counters else level.start
+        for deeper in [i for i in counters if i > ilvl]:
+            del counters[deeper]
+
+        if level.fmt in ("bullet", "none"):
+            return None, False
+        used = [definition.levels.get(i) for i in range(ilvl + 1)]
+        if definition.has_override or any(
+            lv is None or lv.fmt != "decimal" or lv.has_restart for lv in used
+        ):
+            return None, True
+        pattern = r"\.".join(f"%{i + 1}" for i in range(ilvl + 1))
+        if not re.fullmatch(rf"(?:chapter\s+)?{pattern}[.):]?\s*", level.text, re.IGNORECASE):
+            return None, True
+
+        label = level.text.strip()
+        for i, lv in enumerate(used):
+            # Word shows the start value for a parent level that has not appeared yet.
+            label = label.replace(f"%{i + 1}", str(counters.get(i, lv.start if lv else 1)))
+        return label, False
+
+
+def _inherit_headers_and_footers(sections: list[SectionInfo]) -> None:
+    """A section without its own header/footer reference uses the previous section's."""
+    for previous, current in pairwise(sections):
+        for attr in ("headers", "footers"):
+            own = getattr(current, attr)
+            own_types = {part.ref_type for part in own}
+            own.extend(part for part in getattr(previous, attr) if part.ref_type not in own_types)
 
 
 def _dominant_run_prop(runs: list[RunInfo], attr: str, fallback: Any) -> Any:
@@ -513,7 +601,7 @@ def build_model(path: str | Path, required_sections: list[str] | None = None) ->
 
         theme = parse_theme_fonts(theme_xml)
         resolver = StyleResolver(styles_xml, theme)
-        complex_num_ids = _has_multilevel_numbering(numbering_xml)
+        numbering = NumberingResolver(numbering_xml, resolver)
 
         has_tracked_changes = (
             doc_root.find(f".//{W}ins") is not None or doc_root.find(f".//{W}del") is not None
@@ -556,6 +644,7 @@ def build_model(path: str | Path, required_sections: list[str] | None = None) ->
 
         for idx, sp in enumerate(sect_els):
             sections.append(_parse_section(sp, idx, rels, zf))
+        _inherit_headers_and_footers(sections)
 
     # Walk body children to preserve paragraph/table/figure order
     para_idx = 0
@@ -592,17 +681,7 @@ def build_model(path: str | Path, required_sections: list[str] | None = None) ->
             p_el, resolver, para_rpr, chain_broken
         )
 
-        # numPr inspection
-        num_pr = p_el.find(f"{W}pPr/{W}numPr")
-        has_num_pr = num_pr is not None
-        num_id: str | None = None
-        ilvl: int | None = None
-        if num_pr is not None:
-            nid_el = num_pr.find(f"{W}numId")
-            ilvl_el = num_pr.find(f"{W}ilvl")
-            num_id = nid_el.get(f"{W}val") if nid_el is not None else None
-            if ilvl_el is not None and (ilvl_el.get(f"{W}val") or "").isdigit():
-                ilvl = int(ilvl_el.get(f"{W}val"))
+        number_label, numbering_unresolved = numbering.next_label(p_el, style_id)
 
         real_level = _infer_heading_level(style_id, style_name, ppr_props)
         is_real_heading = real_level is not None and bool(text.strip()) and not in_table and not is_toc_para
@@ -651,9 +730,8 @@ def build_model(path: str | Path, required_sections: list[str] | None = None) ->
             real_heading_level=real_level if is_real_heading else None,
             is_caption=is_caption,
             is_code=is_code,
-            has_num_pr=has_num_pr,
-            num_id=num_id,
-            ilvl=ilvl,
+            number_label=number_label,
+            numbering_unresolved=numbering_unresolved,
             has_drawing=has_drawing,
         )
         para_idx += 1
@@ -720,6 +798,7 @@ def build_model(path: str | Path, required_sections: list[str] | None = None) ->
             or p.is_real_heading
             or p.is_caption
             or p.is_code
+            or p.style_name.lower() in ("title", "subtitle")
         ):
             continue
         words = stripped.split()
@@ -757,6 +836,19 @@ def build_model(path: str | Path, required_sections: list[str] | None = None) ->
                 break
 
     no_title_boundary = first_boundary_idx is None
+
+    # Large or bold lines on the cover page (title, names, college) are not section headings
+    if first_boundary_idx is not None:
+        for p in paragraphs:
+            if (
+                p.index < first_boundary_idx
+                and p.page_estimate == 1
+                and p.is_pseudo_heading
+                and not _NUMBERED_HEADING_RE.match(p.text.strip())
+            ):
+                p.is_pseudo_heading = False
+                p.pseudo_heading_level = None
+
     nearest: str | None = None
     in_front_matter_list = False
     for p in paragraphs:
@@ -786,7 +878,7 @@ def build_model(path: str | Path, required_sections: list[str] | None = None) ->
         if el.kind == "paragraph" and el.paragraph is not None:
             p = el.paragraph
             if p.is_real_heading or p.is_pseudo_heading:
-                m_ch = re.match(r"^(?:chapter\s+(\d+)|(\d+)(?:\.\d+)*[.)]?\s+)", p.text.strip(), re.IGNORECASE)
+                m_ch = re.match(r"^(?:chapter\s+(\d+)|(\d+)(?:\.\d+)*[.)]?\s+)", p.numbered_text, re.IGNORECASE)
                 if m_ch:
                     ch_str = m_ch.group(1) or m_ch.group(2)
                     if ch_str and ch_str.isdigit():
@@ -794,7 +886,7 @@ def build_model(path: str | Path, required_sections: list[str] | None = None) ->
         el.chapter_number = cur_ch
 
     has_complex_numbering = any(
-        (p.is_real_heading or p.is_pseudo_heading) and p.has_num_pr and p.num_id in complex_num_ids
+        (p.is_real_heading or p.is_pseudo_heading) and p.numbering_unresolved
         for p in paragraphs
     )
 

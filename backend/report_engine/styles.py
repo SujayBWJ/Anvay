@@ -331,6 +331,26 @@ class StyleResolver:
 
         return style_id, style_name, merged_ppr, merged_rpr, chain_broken
 
+    def resolve_numbering(
+        self, p_el: etree._Element, style_id: str | None
+    ) -> tuple[str | None, int | None]:
+        """Return (numId, ilvl) set on the paragraph or inherited from its style chain."""
+        chain, _ = self._walk_style_chain(style_id)
+        num_id: str | None = None
+        ilvl: int | None = None
+        for el in (p_el, *chain):
+            num_pr = el.find(f"{W}pPr/{W}numPr")
+            if num_pr is None:
+                continue
+            nid_el = num_pr.find(f"{W}numId")
+            ilvl_el = num_pr.find(f"{W}ilvl")
+            if ilvl is None and ilvl_el is not None and (ilvl_el.get(f"{W}val") or "").isdigit():
+                ilvl = int(ilvl_el.get(f"{W}val"))
+            if nid_el is not None:
+                num_id = nid_el.get(f"{W}val")
+                break
+        return num_id, ilvl
+
     def resolve_run_props(
         self,
         r_el: etree._Element,

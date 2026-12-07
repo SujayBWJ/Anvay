@@ -1,0 +1,49 @@
+{
+  "fixture": "01_compliant.docx",
+  "profile": "profile.final-year.json",
+  "expected": {
+    "R01": {
+      "status": "pass",
+      "why": "Every section has A4 margins of top 2.5 cm, bottom 2.5 cm, left 3.5 cm, right 2.5 cm."
+    },
+    "R02": {
+      "status": "pass",
+      "why": "Body paragraphs use Times New Roman at 12 pt."
+    },
+    "R03": {
+      "status": "pass",
+      "why": "Body paragraphs use 1.5 line spacing and 6 pt after."
+    },
+    "R04": {
+      "status": "pass",
+      "why": "Chapter and subsection titles use semantic Heading 1 through Heading 3 styles."
+    },
+    "R05": {
+      "status": "pass",
+      "why": "Chapter headings use decimal numbering: 1, 1.1 and 1.1.1."
+    },
+    "R06": {
+      "status": "pass",
+      "why": "Heading levels use the profile sizes, bold setting and capitalization."
+    },
+    "R07": {
+      "status": "pass",
+      "why": "A PAGE field is centred in each page footer."
+    },
+    "R08": {
+      "status": "pass",
+      "why": "All nine required sections appear in the required order."
+    },
+    "R09": {
+      "status": "pass",
+      "why": "Table of Contents contains a real TOC field."
+    },
+    "R10": {
+      "status": "pass",
+      "why": "Every figure and table caption follows the chapter.number pattern."
+    }
+  },
+  "traps": [
+    "Do not require captions when no image or table appears on a page."
+  ]
+}

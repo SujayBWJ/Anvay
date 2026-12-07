@@ -1,0 +1,4 @@
+1. Increase the left margin to 3.5 cm.
+2. Use Times New Roman 12 pt throughout.
+3. Explain why this algorithm was chosen.
+4. Add decimal numbering to the headings.

@@ -1,0 +1,50 @@
+{
+  "fixture": "05_long_with_figures.docx",
+  "profile": "profile.final-year.json",
+  "expected": {
+    "R01": {
+      "status": "pass",
+      "why": "All sections use the profile margins."
+    },
+    "R02": {
+      "status": "pass",
+      "why": "Body text uses Times New Roman 12 pt."
+    },
+    "R03": {
+      "status": "pass",
+      "why": "Body paragraphs use 1.5 spacing and 6 pt after."
+    },
+    "R04": {
+      "status": "pass",
+      "why": "Chapter titles use Heading styles."
+    },
+    "R05": {
+      "status": "pass",
+      "why": "Chapter titles use decimal numbering."
+    },
+    "R06": {
+      "status": "pass",
+      "why": "Headings match the specified size, bold and case."
+    },
+    "R07": {
+      "status": "pass",
+      "why": "The footer contains a centred PAGE field."
+    },
+    "R08": {
+      "status": "pass",
+      "why": "All required sections appear in the required order."
+    },
+    "R09": {
+      "status": "pass",
+      "why": "Table of Contents contains a real TOC field."
+    },
+    "R10": {
+      "status": "fail",
+      "why": "Six figures and four tables are present, but one figure caption is missing and one table is numbered incorrectly."
+    }
+  },
+  "traps": [
+    "Do not stop caption checks after the first page.",
+    "Six figures and four tables exist; exactly two captions are defective."
+  ]
+}

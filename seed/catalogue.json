@@ -1,0 +1,482 @@
+{
+  "institution": {
+    "id": "institution-demo",
+    "name": "ANVAY Synthetic Demo Institution",
+    "code": "DEMO"
+  },
+  "programmes": [
+    {
+      "id": "programme-cse",
+      "institution_id": "institution-demo",
+      "name": "Computer Science and Engineering",
+      "code": "CSE"
+    },
+    {
+      "id": "programme-ece",
+      "institution_id": "institution-demo",
+      "name": "Electronics and Communication Engineering",
+      "code": "ECE"
+    }
+  ],
+  "schemes": [
+    {
+      "id": "scheme-demo-2024",
+      "institution_id": "institution-demo",
+      "name": "Synthetic Demo Scheme 2024",
+      "year": 2024
+    }
+  ],
+  "subjects": [
+    {
+      "id": "subject-dbms",
+      "scheme_id": "scheme-demo-2024",
+      "code": "CSE501",
+      "name": "Database Management Systems"
+    },
+    {
+      "id": "subject-os",
+      "scheme_id": "scheme-demo-2024",
+      "code": "CSE502",
+      "name": "Operating Systems"
+    },
+    {
+      "id": "subject-cn",
+      "scheme_id": "scheme-demo-2024",
+      "code": "CSE503",
+      "name": "Computer Networks"
+    },
+    {
+      "id": "subject-se",
+      "scheme_id": "scheme-demo-2024",
+      "code": "CSE601",
+      "name": "Software Engineering"
+    },
+    {
+      "id": "subject-signals",
+      "scheme_id": "scheme-demo-2024",
+      "code": "ECE501",
+      "name": "Signals and Systems"
+    },
+    {
+      "id": "subject-microprocessors",
+      "scheme_id": "scheme-demo-2024",
+      "code": "ECE601",
+      "name": "Microprocessors and Interfacing"
+    }
+  ],
+  "subject_offerings": [
+    {
+      "id": "offering-dbms",
+      "programme_id": "programme-cse",
+      "semester_no": 5,
+      "subject_id": "subject-dbms",
+      "kind": "core"
+    },
+    {
+      "id": "offering-os",
+      "programme_id": "programme-cse",
+      "semester_no": 5,
+      "subject_id": "subject-os",
+      "kind": "core"
+    },
+    {
+      "id": "offering-cn",
+      "programme_id": "programme-cse",
+      "semester_no": 5,
+      "subject_id": "subject-cn",
+      "kind": "core"
+    },
+    {
+      "id": "offering-se",
+      "programme_id": "programme-cse",
+      "semester_no": 6,
+      "subject_id": "subject-se",
+      "kind": "core"
+    },
+    {
+      "id": "offering-signals",
+      "programme_id": "programme-ece",
+      "semester_no": 5,
+      "subject_id": "subject-signals",
+      "kind": "core"
+    },
+    {
+      "id": "offering-microprocessors",
+      "programme_id": "programme-ece",
+      "semester_no": 6,
+      "subject_id": "subject-microprocessors",
+      "kind": "core"
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-dbms-1",
+      "subject_id": "subject-dbms",
+      "number": 1,
+      "title": "Database Foundations"
+    },
+    {
+      "id": "unit-dbms-2",
+      "subject_id": "subject-dbms",
+      "number": 2,
+      "title": "SQL and Design"
+    },
+    {
+      "id": "unit-dbms-3",
+      "subject_id": "subject-dbms",
+      "number": 3,
+      "title": "Transactions and Storage"
+    },
+    {
+      "id": "unit-os-1",
+      "subject_id": "subject-os",
+      "number": 1,
+      "title": "Process Management"
+    },
+    {
+      "id": "unit-os-2",
+      "subject_id": "subject-os",
+      "number": 2,
+      "title": "Concurrency"
+    },
+    {
+      "id": "unit-os-3",
+      "subject_id": "subject-os",
+      "number": 3,
+      "title": "Memory and Storage"
+    },
+    {
+      "id": "unit-cn-1",
+      "subject_id": "subject-cn",
+      "number": 1,
+      "title": "Network Models"
+    },
+    {
+      "id": "unit-cn-2",
+      "subject_id": "subject-cn",
+      "number": 2,
+      "title": "Routing"
+    },
+    {
+      "id": "unit-cn-3",
+      "subject_id": "subject-cn",
+      "number": 3,
+      "title": "Transport and Applications"
+    },
+    {
+      "id": "unit-se-1",
+      "subject_id": "subject-se",
+      "number": 1,
+      "title": "Requirements"
+    },
+    {
+      "id": "unit-se-2",
+      "subject_id": "subject-se",
+      "number": 2,
+      "title": "Design and Construction"
+    },
+    {
+      "id": "unit-se-3",
+      "subject_id": "subject-se",
+      "number": 3,
+      "title": "Delivery"
+    },
+    {
+      "id": "unit-signals-1",
+      "subject_id": "subject-signals",
+      "number": 1,
+      "title": "Signal Basics"
+    },
+    {
+      "id": "unit-signals-2",
+      "subject_id": "subject-signals",
+      "number": 2,
+      "title": "Analysis"
+    },
+    {
+      "id": "unit-signals-3",
+      "subject_id": "subject-signals",
+      "number": 3,
+      "title": "Sampling"
+    },
+    {
+      "id": "unit-microprocessors-1",
+      "subject_id": "subject-microprocessors",
+      "number": 1,
+      "title": "Processor Architecture"
+    },
+    {
+      "id": "unit-microprocessors-2",
+      "subject_id": "subject-microprocessors",
+      "number": 2,
+      "title": "Interfacing"
+    },
+    {
+      "id": "unit-microprocessors-3",
+      "subject_id": "subject-microprocessors",
+      "number": 3,
+      "title": "Peripherals"
+    }
+  ],
+  "topics": [
+    {
+      "id": "topic-dbms-relational-model",
+      "subject_id": "subject-dbms",
+      "unit_id": "unit-dbms-1",
+      "title": "Relational model",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-dbms-relational-algebra",
+      "subject_id": "subject-dbms",
+      "unit_id": "unit-dbms-1",
+      "title": "Relational algebra",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-dbms-sql",
+      "subject_id": "subject-dbms",
+      "unit_id": "unit-dbms-2",
+      "title": "SQL queries",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-dbms-normalization",
+      "subject_id": "subject-dbms",
+      "unit_id": "unit-dbms-2",
+      "title": "Normalization",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-dbms-transactions",
+      "subject_id": "subject-dbms",
+      "unit_id": "unit-dbms-3",
+      "title": "Transactions",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-dbms-indexing",
+      "subject_id": "subject-dbms",
+      "unit_id": "unit-dbms-3",
+      "title": "Indexing and query planning",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-os-processes",
+      "subject_id": "subject-os",
+      "unit_id": "unit-os-1",
+      "title": "Processes and threads",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-os-scheduling",
+      "subject_id": "subject-os",
+      "unit_id": "unit-os-1",
+      "title": "CPU scheduling",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-os-synchronization",
+      "subject_id": "subject-os",
+      "unit_id": "unit-os-2",
+      "title": "Synchronization",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-os-deadlocks",
+      "subject_id": "subject-os",
+      "unit_id": "unit-os-2",
+      "title": "Deadlocks",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-os-paging",
+      "subject_id": "subject-os",
+      "unit_id": "unit-os-3",
+      "title": "Paging",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-os-virtual-memory",
+      "subject_id": "subject-os",
+      "unit_id": "unit-os-3",
+      "title": "Virtual memory",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-os-file-systems",
+      "subject_id": "subject-os",
+      "unit_id": "unit-os-3",
+      "title": "File systems",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-cn-layers",
+      "subject_id": "subject-cn",
+      "unit_id": "unit-cn-1",
+      "title": "Layered network models",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-cn-addressing",
+      "subject_id": "subject-cn",
+      "unit_id": "unit-cn-1",
+      "title": "Addressing and subnetting",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-cn-routing",
+      "subject_id": "subject-cn",
+      "unit_id": "unit-cn-2",
+      "title": "Routing algorithms",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-cn-congestion",
+      "subject_id": "subject-cn",
+      "unit_id": "unit-cn-2",
+      "title": "Congestion control",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-cn-tcp",
+      "subject_id": "subject-cn",
+      "unit_id": "unit-cn-3",
+      "title": "TCP and UDP",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-cn-dns",
+      "subject_id": "subject-cn",
+      "unit_id": "unit-cn-3",
+      "title": "DNS and application protocols",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-se-requirements",
+      "subject_id": "subject-se",
+      "unit_id": "unit-se-1",
+      "title": "Requirements analysis",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-se-use-cases",
+      "subject_id": "subject-se",
+      "unit_id": "unit-se-1",
+      "title": "Use-case modelling",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-se-architecture",
+      "subject_id": "subject-se",
+      "unit_id": "unit-se-2",
+      "title": "Software architecture",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-se-testing",
+      "subject_id": "subject-se",
+      "unit_id": "unit-se-2",
+      "title": "Software testing",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-se-agile",
+      "subject_id": "subject-se",
+      "unit_id": "unit-se-3",
+      "title": "Agile development",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-se-configuration",
+      "subject_id": "subject-se",
+      "unit_id": "unit-se-3",
+      "title": "Configuration management",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-signals-discrete-signals",
+      "subject_id": "subject-signals",
+      "unit_id": "unit-signals-1",
+      "title": "Discrete-time signals",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-signals-systems",
+      "subject_id": "subject-signals",
+      "unit_id": "unit-signals-1",
+      "title": "Linear systems",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-signals-convolution",
+      "subject_id": "subject-signals",
+      "unit_id": "unit-signals-2",
+      "title": "Convolution",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-signals-fourier",
+      "subject_id": "subject-signals",
+      "unit_id": "unit-signals-2",
+      "title": "Fourier analysis",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-signals-sampling",
+      "subject_id": "subject-signals",
+      "unit_id": "unit-signals-3",
+      "title": "Sampling and reconstruction",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-signals-transforms",
+      "subject_id": "subject-signals",
+      "unit_id": "unit-signals-3",
+      "title": "Signal transforms",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-microprocessors-architecture",
+      "subject_id": "subject-microprocessors",
+      "unit_id": "unit-microprocessors-1",
+      "title": "Processor architecture",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-microprocessors-instructions",
+      "subject_id": "subject-microprocessors",
+      "unit_id": "unit-microprocessors-1",
+      "title": "Instruction sets",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-microprocessors-memory-interfacing",
+      "subject_id": "subject-microprocessors",
+      "unit_id": "unit-microprocessors-2",
+      "title": "Memory interfacing",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-microprocessors-io-interfacing",
+      "subject_id": "subject-microprocessors",
+      "unit_id": "unit-microprocessors-2",
+      "title": "I/O interfacing",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-microprocessors-interrupts",
+      "subject_id": "subject-microprocessors",
+      "unit_id": "unit-microprocessors-3",
+      "title": "Interrupts",
+      "source_version": "demo-v1"
+    },
+    {
+      "id": "topic-microprocessors-timers",
+      "subject_id": "subject-microprocessors",
+      "unit_id": "unit-microprocessors-3",
+      "title": "Timers and serial communication",
+      "source_version": "demo-v1"
+    }
+  ]
+}

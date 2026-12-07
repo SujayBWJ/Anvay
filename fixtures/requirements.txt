@@ -1,0 +1,7 @@
+python-docx
+lxml
+reportlab
+pypdf  # optional: PDF inspection helpers
+pytest
+playwright
+ruff

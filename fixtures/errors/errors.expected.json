@@ -1,0 +1,7 @@
+{
+  "corrupted.docx": "corrupted",
+  "password_protected.docx": "password_protected",
+  "legacy.doc": "legacy_doc",
+  "empty.docx": "empty",
+  "oversized.docx": "too_large"
+}

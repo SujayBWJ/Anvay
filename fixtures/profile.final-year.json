@@ -1,0 +1,73 @@
+{
+  "id": "final-year-project",
+  "name": "Final-year project report (placeholder values)",
+  "version": 1,
+  "page": {
+    "size": "A4",
+    "margins_cm": {
+      "top": 2.5,
+      "bottom": 2.5,
+      "left": 3.5,
+      "right": 2.5
+    }
+  },
+  "body": {
+    "font": "Times New Roman",
+    "size_pt": 12,
+    "line_spacing": 1.5,
+    "space_after_pt": 6
+  },
+  "headings": {
+    "numbering": "decimal",
+    "levels": {
+      "1": {
+        "size_pt": 16,
+        "bold": true,
+        "case": "upper"
+      },
+      "2": {
+        "size_pt": 14,
+        "bold": true,
+        "case": "title"
+      },
+      "3": {
+        "size_pt": 12,
+        "bold": true,
+        "case": "title"
+      }
+    }
+  },
+  "page_numbers": {
+    "required": true,
+    "position": "footer_center"
+  },
+  "toc": {
+    "required": true,
+    "as_field": true
+  },
+  "captions": {
+    "figure": "Figure {chapter}.{n}: {text}",
+    "table": "Table {chapter}.{n}: {text}"
+  },
+  "required_sections": [
+    "Certificate",
+    "Declaration",
+    "Acknowledgement",
+    "Abstract",
+    "Table of Contents",
+    "List of Figures",
+    "List of Tables",
+    "Introduction",
+    "References"
+  ],
+  "_placeholder": true,
+  "_todo": [
+    "Confirm page size and all margins from the college handbook",
+    "Confirm body font, size, line spacing and paragraph spacing",
+    "Confirm heading numbering, sizes, bolding and capitalization",
+    "Confirm page-number location",
+    "Confirm whether the table of contents must be a Word field",
+    "Confirm required sections and their order",
+    "Confirm figure and table caption patterns"
+  ]
+}

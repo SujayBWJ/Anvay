@@ -1,0 +1,22 @@
+[
+  {
+    "text": "Increase the left margin to 3.5 cm.",
+    "category": "format",
+    "linked_rule_id": "R01"
+  },
+  {
+    "text": "Use Times New Roman 12 pt throughout.",
+    "category": "format",
+    "linked_rule_id": "R02"
+  },
+  {
+    "text": "Explain why this algorithm was chosen.",
+    "category": "content",
+    "linked_rule_id": null
+  },
+  {
+    "text": "Add decimal numbering to the headings.",
+    "category": "format",
+    "linked_rule_id": "R05"
+  }
+]

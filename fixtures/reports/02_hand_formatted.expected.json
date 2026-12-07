@@ -1,0 +1,52 @@
+{
+  "fixture": "02_hand_formatted.docx",
+  "profile": "profile.final-year.json",
+  "expected": {
+    "R01": {
+      "status": "pass",
+      "why": "All sections use the profile margins."
+    },
+    "R02": {
+      "status": "fail",
+      "why": "Body runs explicitly use Calibri 11 pt instead of Times New Roman 12 pt."
+    },
+    "R03": {
+      "status": "cannot_check",
+      "why": "One body paragraph refers to a missing paragraph style, so its inherited spacing cannot be resolved."
+    },
+    "R04": {
+      "status": "fail",
+      "why": "Chapter titles are bold Normal paragraphs, not Heading styles."
+    },
+    "R05": {
+      "status": "fail",
+      "why": "Numbers such as 'Chapter 1' are typed into Normal text and are not heading numbering."
+    },
+    "R06": {
+      "status": "fail",
+      "why": "Chapter titles use mixed case and 13 pt rather than the specified uppercase 16 pt."
+    },
+    "R07": {
+      "status": "fail",
+      "why": "The footer has no PAGE field."
+    },
+    "R08": {
+      "status": "pass",
+      "why": "All required section names appear in the required order."
+    },
+    "R09": {
+      "status": "fail",
+      "why": "The words 'Table of Contents' are typed; there is no TOC field."
+    },
+    "R10": {
+      "status": "pass",
+      "why": "The two captions use the required Figure 1.1 and Table 1.1 patterns."
+    }
+  },
+  "traps": [
+    "R04 must fail: bold Normal paragraphs are not heading styles.",
+    "R05 must fail: typed numbering is not semantic numbering.",
+    "R09 must fail: a typed title is not a TOC field.",
+    "R03 cannot be checked because the paragraph style id is missing."
+  ]
+}

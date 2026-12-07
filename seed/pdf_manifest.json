@@ -1,0 +1,2437 @@
+{
+  "format": "anvay-demo-pdf-manifest-v1",
+  "watermark": "DEMO DATA - not a real exam paper",
+  "pdfs": [
+    {
+      "resource_id": "resource-dbms-pyq-2021",
+      "file": "pdfs/dbms_pyq_2021_may_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "DBMS 2021 - May 2021 Internal - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the relational model and distinguish a relation from a tuple.",
+            "Q2. For a library database, identify candidate keys for Book and Loan.",
+            "Q3. Describe entity integrity and referential integrity with an example.",
+            "Q4. Translate a selection and projection request into relational algebra.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the relational model and distinguish a relation from a tuple.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the relational model and distinguish a relation from a tuple."
+              ]
+            },
+            {
+              "question_text": "For a library database, identify candidate keys for Book and Loan.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. For a library database, identify candidate keys for Book and Loan."
+              ]
+            },
+            {
+              "question_text": "Describe entity integrity and referential integrity with an example.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Describe entity integrity and referential integrity with an example."
+              ]
+            },
+            {
+              "question_text": "Translate a selection and projection request into relational algebra.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Translate a selection and projection request into relational algebra."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "DBMS 2021 - May 2021 Internal - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Explain how a join can be expressed with relational algebra operators.",
+            "Q6. Write an SQL query listing customers with at least two completed orders.",
+            "Q7. Use GROUP BY and HAVING to find departments above an average score.",
+            "Q8. Explain the difference between a correlated subquery and a join.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain how a join can be expressed with relational algebra operators.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Explain how a join can be expressed with relational algebra operators."
+              ]
+            },
+            {
+              "question_text": "Write an SQL query listing customers with at least two completed orders.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Write an SQL query listing customers with at least two completed orders."
+              ]
+            },
+            {
+              "question_text": "Use GROUP BY and HAVING to find departments above an average score.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Use GROUP BY and HAVING to find departments above an average score."
+              ]
+            },
+            {
+              "question_text": "Explain the difference between a correlated subquery and a join.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. Explain the difference between a correlated subquery and a join."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-dbms-pyq-2022",
+      "file": "pdfs/dbms_pyq_2022_nov_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "DBMS 2022 - Nov 2022 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Find the functional dependencies that violate 2NF in an enrolment relation.",
+            "Q2. Decompose a relation into 3NF and state whether it is lossless.",
+            "Q3. Explain the purpose of a transaction and the meaning of atomicity.",
+            "Q4. Apply a precedence graph test to decide if a schedule is conflict serializable.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Find the functional dependencies that violate 2NF in an enrolment relation.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Find the functional dependencies that violate 2NF in an enrolment relation."
+              ]
+            },
+            {
+              "question_text": "Decompose a relation into 3NF and state whether it is lossless.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Decompose a relation into 3NF and state whether it is lossless."
+              ]
+            },
+            {
+              "question_text": "Explain the purpose of a transaction and the meaning of atomicity.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Explain the purpose of a transaction and the meaning of atomicity."
+              ]
+            },
+            {
+              "question_text": "Apply a precedence graph test to decide if a schedule is conflict serializable.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Apply a precedence graph test to decide if a schedule is conflict serializable."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "DBMS 2022 - Nov 2022 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Compare strict two-phase locking with timestamp ordering.",
+            "Q6. Show how a lost update occurs and give a locking-based prevention.",
+            "Q7. Explain the role of a write-ahead log during recovery.",
+            "Q8. Distinguish a clustered index from a secondary index.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Compare strict two-phase locking with timestamp ordering.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Compare strict two-phase locking with timestamp ordering."
+              ]
+            },
+            {
+              "question_text": "Show how a lost update occurs and give a locking-based prevention.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Show how a lost update occurs and give a locking-based prevention."
+              ]
+            },
+            {
+              "question_text": "Explain the role of a write-ahead log during recovery.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Explain the role of a write-ahead log during recovery."
+              ]
+            },
+            {
+              "question_text": "Distinguish a clustered index from a secondary index.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. Distinguish a clustered index from a secondary index."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-dbms-pyq-2023",
+      "file": "pdfs/dbms_pyq_2023_nov_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "DBMS 2023 - Nov 2023 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Estimate B+ tree search cost from a stated height and fan-out.",
+            "Q2. Choose an index for a range query and justify the choice.",
+            "Q3. Explain why a query optimizer compares alternative execution plans.",
+            "Q4. Choose between a table scan and index scan using selectivity.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Estimate B+ tree search cost from a stated height and fan-out.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Estimate B+ tree search cost from a stated height and fan-out."
+              ]
+            },
+            {
+              "question_text": "Choose an index for a range query and justify the choice.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Choose an index for a range query and justify the choice."
+              ]
+            },
+            {
+              "question_text": "Explain why a query optimizer compares alternative execution plans.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Explain why a query optimizer compares alternative execution plans."
+              ]
+            },
+            {
+              "question_text": "Choose between a table scan and index scan using selectivity.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Choose between a table scan and index scan using selectivity."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "DBMS 2023 - Nov 2023 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Explain the difference between a primary key and a candidate key.",
+            "Q6. Write a query using a left outer join to retain unmatched rows.",
+            "Q7. Identify a partial dependency in a relation with a composite key.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the difference between a primary key and a candidate key.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Explain the difference between a primary key and a candidate key."
+              ]
+            },
+            {
+              "question_text": "Write a query using a left outer join to retain unmatched rows.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Write a query using a left outer join to retain unmatched rows."
+              ]
+            },
+            {
+              "question_text": "Identify a partial dependency in a relation with a composite key.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Identify a partial dependency in a relation with a composite key."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-dbms-pyq-2024",
+      "file": "pdfs/dbms_pyq_2024_may_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "DBMS 2024 - May 2024 Supplementary - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain how a checkpoint reduces database recovery work.",
+            "Q2. Test a schedule for view serializability using read-from relationships.",
+            "Q3. Compare a dense index with a sparse index for an ordered data file.",
+            "Q4. Explain how a hash index handles equality search and range queries.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain how a checkpoint reduces database recovery work.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain how a checkpoint reduces database recovery work."
+              ]
+            },
+            {
+              "question_text": "Test a schedule for view serializability using read-from relationships.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Test a schedule for view serializability using read-from relationships."
+              ]
+            },
+            {
+              "question_text": "Compare a dense index with a sparse index for an ordered data file.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Compare a dense index with a sparse index for an ordered data file."
+              ]
+            },
+            {
+              "question_text": "Explain how a hash index handles equality search and range queries.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Explain how a hash index handles equality search and range queries."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "DBMS 2024 - May 2024 Supplementary - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Write a query that finds the second-highest distinct salary.",
+            "Q6. Compare lossless decomposition with dependency preservation.",
+            "Q7. Describe a buffer-management choice that can affect query performance.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Write a query that finds the second-highest distinct salary.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Write a query that finds the second-highest distinct salary."
+              ]
+            },
+            {
+              "question_text": "Compare lossless decomposition with dependency preservation.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Compare lossless decomposition with dependency preservation."
+              ]
+            },
+            {
+              "question_text": "Describe a buffer-management choice that can affect query performance.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Describe a buffer-management choice that can affect query performance."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-dbms-notes-2024",
+      "file": "pdfs/dbms_revision_notes_2024_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Database Management Systems Unit Revision Notes - Synthetic Demo",
+            "Synthetic revision notes - for demonstration only",
+            "- Relational model: review the definition, a worked example, and one design limitation.",
+            "- Relational algebra: review the definition, a worked example, and one design limitation.",
+            "- SQL queries: review the definition, a worked example, and one design limitation.",
+            "- Normalization: review the definition, a worked example, and one design limitation.",
+            "All examples on this page are original synthetic material.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": []
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Database Management Systems Unit Revision Notes - Synthetic Demo",
+            "Synthetic revision notes - for demonstration only",
+            "- Transactions: review the definition, a worked example, and one design limitation.",
+            "- Indexing and query planning: review the definition, a worked example, and one design limitation.",
+            "- Check assumptions before applying a formula.",
+            "- Show intermediate steps so another student can follow the reasoning.",
+            "All examples on this page are original synthetic material.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": []
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-os-pyq-2021",
+      "file": "pdfs/os_pyq_2021_may_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Operating Systems 2021 - May 2021 Internal - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Define a process and list information held in a process control block.",
+            "Q2. Compare a process with a thread using address-space ownership.",
+            "Q3. Draw process-state transitions for a preemptive operating system.",
+            "Q4. Apply FCFS scheduling to four jobs and calculate average waiting time.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Define a process and list information held in a process control block.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Define a process and list information held in a process control block."
+              ]
+            },
+            {
+              "question_text": "Compare a process with a thread using address-space ownership.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare a process with a thread using address-space ownership."
+              ]
+            },
+            {
+              "question_text": "Draw process-state transitions for a preemptive operating system.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Draw process-state transitions for a preemptive operating system."
+              ]
+            },
+            {
+              "question_text": "Apply FCFS scheduling to four jobs and calculate average waiting time.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Apply FCFS scheduling to four jobs and calculate average waiting time."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Operating Systems 2021 - May 2021 Internal - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Compare preemptive priority scheduling with round-robin scheduling.",
+            "Q6. Explain how time quantum affects response time and switch overhead.",
+            "Q7. Use shortest-remaining-time-first to find completion times for jobs.",
+            "Q8. State one cause of starvation and a technique that reduces it.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Compare preemptive priority scheduling with round-robin scheduling.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Compare preemptive priority scheduling with round-robin scheduling."
+              ]
+            },
+            {
+              "question_text": "Explain how time quantum affects response time and switch overhead.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how time quantum affects response time and switch overhead."
+              ]
+            },
+            {
+              "question_text": "Use shortest-remaining-time-first to find completion times for jobs.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Use shortest-remaining-time-first to find completion times for jobs."
+              ]
+            },
+            {
+              "question_text": "State one cause of starvation and a technique that reduces it.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State one cause of starvation and a technique that reduces it."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-os-pyq-2022",
+      "file": "pdfs/os_pyq_2022_nov_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Operating Systems 2022 - Nov 2022 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the critical-section problem and its correctness requirements.",
+            "Q2. Use a semaphore to outline mutual exclusion for a shared counter.",
+            "Q3. Compare a mutex with a counting semaphore.",
+            "Q4. Show how a race condition can corrupt a shared queue.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the critical-section problem and its correctness requirements.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the critical-section problem and its correctness requirements."
+              ]
+            },
+            {
+              "question_text": "Use a semaphore to outline mutual exclusion for a shared counter.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Use a semaphore to outline mutual exclusion for a shared counter."
+              ]
+            },
+            {
+              "question_text": "Compare a mutex with a counting semaphore.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Compare a mutex with a counting semaphore."
+              ]
+            },
+            {
+              "question_text": "Show how a race condition can corrupt a shared queue.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Show how a race condition can corrupt a shared queue."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Operating Systems 2022 - Nov 2022 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. List the four necessary conditions for deadlock.",
+            "Q6. Apply a resource-allocation graph to identify a possible deadlock.",
+            "Q7. Use the safety algorithm to determine whether a system state is safe.",
+            "Q8. Compare deadlock prevention with deadlock avoidance.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "List the four necessary conditions for deadlock.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. List the four necessary conditions for deadlock."
+              ]
+            },
+            {
+              "question_text": "Apply a resource-allocation graph to identify a possible deadlock.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Apply a resource-allocation graph to identify a possible deadlock."
+              ]
+            },
+            {
+              "question_text": "Use the safety algorithm to determine whether a system state is safe.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Use the safety algorithm to determine whether a system state is safe."
+              ]
+            },
+            {
+              "question_text": "Compare deadlock prevention with deadlock avoidance.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. Compare deadlock prevention with deadlock avoidance."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-os-pyq-2023",
+      "file": "pdfs/os_pyq_2023_nov_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Operating Systems 2023 - Nov 2023 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Translate a logical address to a physical address using a page table.",
+            "Q2. Count page faults for a reference string using FIFO replacement.",
+            "Q3. Explain Belady's anomaly and name a policy that avoids it.",
+            "Q4. Compare paging with segmentation in allocation and fragmentation.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Translate a logical address to a physical address using a page table.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Translate a logical address to a physical address using a page table."
+              ]
+            },
+            {
+              "question_text": "Count page faults for a reference string using FIFO replacement.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Count page faults for a reference string using FIFO replacement."
+              ]
+            },
+            {
+              "question_text": "Explain Belady's anomaly and name a policy that avoids it.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Explain Belady's anomaly and name a policy that avoids it."
+              ]
+            },
+            {
+              "question_text": "Compare paging with segmentation in allocation and fragmentation.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Compare paging with segmentation in allocation and fragmentation."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Operating Systems 2023 - Nov 2023 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Explain page-fault handling from trap to process restart.",
+            "Q6. Use LRU replacement to count faults for a reference string.",
+            "Q7. Describe the purpose of a translation lookaside buffer.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain page-fault handling from trap to process restart.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Explain page-fault handling from trap to process restart."
+              ]
+            },
+            {
+              "question_text": "Use LRU replacement to count faults for a reference string.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Use LRU replacement to count faults for a reference string."
+              ]
+            },
+            {
+              "question_text": "Describe the purpose of a translation lookaside buffer.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Describe the purpose of a translation lookaside buffer."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-os-pyq-2024",
+      "file": "pdfs/os_pyq_2024_may_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Operating Systems 2024 - May 2024 Supplementary - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain how working-set control can limit thrashing.",
+            "Q2. Compare contiguous and indexed file allocation.",
+            "Q3. Describe information stored in a file control block.",
+            "Q4. Explain how a free-space bitmap represents available disk blocks.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain how working-set control can limit thrashing.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain how working-set control can limit thrashing."
+              ]
+            },
+            {
+              "question_text": "Compare contiguous and indexed file allocation.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare contiguous and indexed file allocation."
+              ]
+            },
+            {
+              "question_text": "Describe information stored in a file control block.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Describe information stored in a file control block."
+              ]
+            },
+            {
+              "question_text": "Explain how a free-space bitmap represents available disk blocks.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Explain how a free-space bitmap represents available disk blocks."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Operating Systems 2024 - May 2024 Supplementary - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Calculate head movement for a short disk queue using SCAN.",
+            "Q6. Distinguish a hard link from a symbolic link.",
+            "Q7. Explain why journaling improves file-system recovery after a crash.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Calculate head movement for a short disk queue using SCAN.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Calculate head movement for a short disk queue using SCAN."
+              ]
+            },
+            {
+              "question_text": "Distinguish a hard link from a symbolic link.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Distinguish a hard link from a symbolic link."
+              ]
+            },
+            {
+              "question_text": "Explain why journaling improves file-system recovery after a crash.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Explain why journaling improves file-system recovery after a crash."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-os-notes-2024",
+      "file": "pdfs/os_revision_notes_2024_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Operating Systems Unit Revision Notes - Synthetic Demo",
+            "Synthetic revision notes - for demonstration only",
+            "- Processes and threads: review the definition, a worked example, and one design limitation.",
+            "- CPU scheduling: review the definition, a worked example, and one design limitation.",
+            "- Synchronization: review the definition, a worked example, and one design limitation.",
+            "- Deadlocks: review the definition, a worked example, and one design limitation.",
+            "All examples on this page are original synthetic material.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": []
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Operating Systems Unit Revision Notes - Synthetic Demo",
+            "Synthetic revision notes - for demonstration only",
+            "- Paging: review the definition, a worked example, and one design limitation.",
+            "- Virtual memory: review the definition, a worked example, and one design limitation.",
+            "- File systems: review the definition, a worked example, and one design limitation.",
+            "- Check assumptions before applying a formula.",
+            "All examples on this page are original synthetic material.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": []
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-cn-pyq-2021",
+      "file": "pdfs/cn_pyq_2021_may_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Computer Networks 2021 - May 2021 Internal - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Layered network models and give a short computing example.",
+            "Q2. Compare two approaches to Addressing and subnetting and state a trade-off.",
+            "Q3. Work through an example involving Routing algorithms and show the steps.",
+            "Q4. Define Congestion control and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Layered network models and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Layered network models and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Addressing and subnetting and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Addressing and subnetting and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Routing algorithms and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Routing algorithms and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Congestion control and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Congestion control and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Computer Networks 2021 - May 2021 Internal - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to TCP and UDP and suggest a remedy.",
+            "Q6. Explain how DNS and application protocols affects system reliability.",
+            "Q7. Apply Layered network models to a short scenario and justify the result.",
+            "Q8. State two properties of Addressing and subnetting and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to TCP and UDP and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to TCP and UDP and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how DNS and application protocols affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how DNS and application protocols affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Layered network models to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Layered network models to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Addressing and subnetting and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Addressing and subnetting and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-cn-pyq-2022",
+      "file": "pdfs/cn_pyq_2022_nov_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Computer Networks 2022 - Nov 2022 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Addressing and subnetting and give a short computing example.",
+            "Q2. Compare two approaches to Routing algorithms and state a trade-off.",
+            "Q3. Work through an example involving Congestion control and show the steps.",
+            "Q4. Define TCP and UDP and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Addressing and subnetting and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Addressing and subnetting and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Routing algorithms and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Routing algorithms and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Congestion control and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Congestion control and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define TCP and UDP and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define TCP and UDP and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Computer Networks 2022 - Nov 2022 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to DNS and application protocols and suggest a remedy.",
+            "Q6. Explain how Layered network models affects system reliability.",
+            "Q7. Apply Addressing and subnetting to a short scenario and justify the result.",
+            "Q8. State two properties of Routing algorithms and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to DNS and application protocols and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to DNS and application protocols and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Layered network models affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Layered network models affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Addressing and subnetting to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Addressing and subnetting to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Routing algorithms and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Routing algorithms and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-cn-pyq-2023",
+      "file": "pdfs/cn_pyq_2023_nov_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Computer Networks 2023 - Nov 2023 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Routing algorithms and give a short computing example.",
+            "Q2. Compare two approaches to Congestion control and state a trade-off.",
+            "Q3. Work through an example involving TCP and UDP and show the steps.",
+            "Q4. Define DNS and application protocols and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Routing algorithms and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Routing algorithms and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Congestion control and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Congestion control and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving TCP and UDP and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving TCP and UDP and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define DNS and application protocols and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define DNS and application protocols and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Computer Networks 2023 - Nov 2023 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Layered network models and suggest a remedy.",
+            "Q6. Explain how Addressing and subnetting affects system reliability.",
+            "Q7. Apply Routing algorithms to a short scenario and justify the result.",
+            "Q8. State two properties of Congestion control and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Layered network models and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Layered network models and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Addressing and subnetting affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Addressing and subnetting affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Routing algorithms to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Routing algorithms to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Congestion control and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Congestion control and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-cn-pyq-2024",
+      "file": "pdfs/cn_pyq_2024_may_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Computer Networks 2024 - May 2024 Supplementary - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Congestion control and give a short computing example.",
+            "Q2. Compare two approaches to TCP and UDP and state a trade-off.",
+            "Q3. Work through an example involving DNS and application protocols and show the steps.",
+            "Q4. Define Layered network models and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Congestion control and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Congestion control and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to TCP and UDP and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to TCP and UDP and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving DNS and application protocols and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving DNS and application protocols and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Layered network models and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Layered network models and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Computer Networks 2024 - May 2024 Supplementary - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Addressing and subnetting and suggest a remedy.",
+            "Q6. Explain how Routing algorithms affects system reliability.",
+            "Q7. Apply Congestion control to a short scenario and justify the result.",
+            "Q8. State two properties of TCP and UDP and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Addressing and subnetting and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Addressing and subnetting and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Routing algorithms affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Routing algorithms affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Congestion control to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Congestion control to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of TCP and UDP and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of TCP and UDP and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-cn-notes-2024",
+      "file": "pdfs/cn_revision_notes_2024_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Computer Networks Unit Revision Notes - Synthetic Demo",
+            "Synthetic revision notes - for demonstration only",
+            "- Layered network models: review the definition, a worked example, and one design limitation.",
+            "- Addressing and subnetting: review the definition, a worked example, and one design limitation.",
+            "- Routing algorithms: review the definition, a worked example, and one design limitation.",
+            "- Congestion control: review the definition, a worked example, and one design limitation.",
+            "All examples on this page are original synthetic material.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": []
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Computer Networks Unit Revision Notes - Synthetic Demo",
+            "Synthetic revision notes - for demonstration only",
+            "- TCP and UDP: review the definition, a worked example, and one design limitation.",
+            "- DNS and application protocols: review the definition, a worked example, and one design limitation.",
+            "- Check assumptions before applying a formula.",
+            "- Show intermediate steps so another student can follow the reasoning.",
+            "All examples on this page are original synthetic material.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": []
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-se-pyq-2021",
+      "file": "pdfs/se_pyq_2021_may_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Software Engineering 2021 - May 2021 Internal - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Requirements analysis and give a short computing example.",
+            "Q2. Compare two approaches to Use-case modelling and state a trade-off.",
+            "Q3. Work through an example involving Software architecture and show the steps.",
+            "Q4. Define Software testing and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Requirements analysis and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Requirements analysis and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Use-case modelling and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Use-case modelling and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Software architecture and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Software architecture and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Software testing and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Software testing and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Software Engineering 2021 - May 2021 Internal - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Agile development and suggest a remedy.",
+            "Q6. Explain how Configuration management affects system reliability.",
+            "Q7. Apply Requirements analysis to a short scenario and justify the result.",
+            "Q8. State two properties of Use-case modelling and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Agile development and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Agile development and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Configuration management affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Configuration management affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Requirements analysis to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Requirements analysis to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Use-case modelling and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Use-case modelling and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-se-pyq-2022",
+      "file": "pdfs/se_pyq_2022_nov_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Software Engineering 2022 - Nov 2022 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Use-case modelling and give a short computing example.",
+            "Q2. Compare two approaches to Software architecture and state a trade-off.",
+            "Q3. Work through an example involving Software testing and show the steps.",
+            "Q4. Define Agile development and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Use-case modelling and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Use-case modelling and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Software architecture and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Software architecture and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Software testing and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Software testing and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Agile development and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Agile development and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Software Engineering 2022 - Nov 2022 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Configuration management and suggest a remedy.",
+            "Q6. Explain how Requirements analysis affects system reliability.",
+            "Q7. Apply Use-case modelling to a short scenario and justify the result.",
+            "Q8. State two properties of Software architecture and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Configuration management and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Configuration management and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Requirements analysis affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Requirements analysis affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Use-case modelling to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Use-case modelling to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Software architecture and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Software architecture and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-se-pyq-2023",
+      "file": "pdfs/se_pyq_2023_nov_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Software Engineering 2023 - Nov 2023 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Software architecture and give a short computing example.",
+            "Q2. Compare two approaches to Software testing and state a trade-off.",
+            "Q3. Work through an example involving Agile development and show the steps.",
+            "Q4. Define Configuration management and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Software architecture and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Software architecture and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Software testing and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Software testing and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Agile development and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Agile development and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Configuration management and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Configuration management and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Software Engineering 2023 - Nov 2023 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Requirements analysis and suggest a remedy.",
+            "Q6. Explain how Use-case modelling affects system reliability.",
+            "Q7. Apply Software architecture to a short scenario and justify the result.",
+            "Q8. State two properties of Software testing and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Requirements analysis and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Requirements analysis and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Use-case modelling affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Use-case modelling affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Software architecture to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Software architecture to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Software testing and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Software testing and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-se-pyq-2024",
+      "file": "pdfs/se_pyq_2024_may_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Software Engineering 2024 - May 2024 Supplementary - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Software testing and give a short computing example.",
+            "Q2. Compare two approaches to Agile development and state a trade-off.",
+            "Q3. Work through an example involving Configuration management and show the steps.",
+            "Q4. Define Requirements analysis and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Software testing and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Software testing and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Agile development and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Agile development and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Configuration management and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Configuration management and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Requirements analysis and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Requirements analysis and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Software Engineering 2024 - May 2024 Supplementary - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Use-case modelling and suggest a remedy.",
+            "Q6. Explain how Software architecture affects system reliability.",
+            "Q7. Apply Software testing to a short scenario and justify the result.",
+            "Q8. State two properties of Agile development and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Use-case modelling and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Use-case modelling and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Software architecture affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Software architecture affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Software testing to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Software testing to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Agile development and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Agile development and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-se-notes-2024",
+      "file": "pdfs/se_revision_notes_2024_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Software Engineering Unit Revision Notes - Synthetic Demo",
+            "Synthetic revision notes - for demonstration only",
+            "- Requirements analysis: review the definition, a worked example, and one design limitation.",
+            "- Use-case modelling: review the definition, a worked example, and one design limitation.",
+            "- Software architecture: review the definition, a worked example, and one design limitation.",
+            "- Software testing: review the definition, a worked example, and one design limitation.",
+            "All examples on this page are original synthetic material.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": []
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Software Engineering Unit Revision Notes - Synthetic Demo",
+            "Synthetic revision notes - for demonstration only",
+            "- Agile development: review the definition, a worked example, and one design limitation.",
+            "- Configuration management: review the definition, a worked example, and one design limitation.",
+            "- Check assumptions before applying a formula.",
+            "- Show intermediate steps so another student can follow the reasoning.",
+            "All examples on this page are original synthetic material.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": []
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-signals-pyq-2021",
+      "file": "pdfs/signals_pyq_2021_may_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Signals and Systems 2021 - May 2021 Internal - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Discrete-time signals and give a short computing example.",
+            "Q2. Compare two approaches to Linear systems and state a trade-off.",
+            "Q3. Work through an example involving Convolution and show the steps.",
+            "Q4. Define Fourier analysis and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Discrete-time signals and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Discrete-time signals and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Linear systems and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Linear systems and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Convolution and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Convolution and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Fourier analysis and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Fourier analysis and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Signals and Systems 2021 - May 2021 Internal - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Sampling and reconstruction and suggest a remedy.",
+            "Q6. Explain how Signal transforms affects system reliability.",
+            "Q7. Apply Discrete-time signals to a short scenario and justify the result.",
+            "Q8. State two properties of Linear systems and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Sampling and reconstruction and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Sampling and reconstruction and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Signal transforms affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Signal transforms affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Discrete-time signals to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Discrete-time signals to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Linear systems and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Linear systems and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-signals-pyq-2022",
+      "file": "pdfs/signals_pyq_2022_nov_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Signals and Systems 2022 - Nov 2022 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Linear systems and give a short computing example.",
+            "Q2. Compare two approaches to Convolution and state a trade-off.",
+            "Q3. Work through an example involving Fourier analysis and show the steps.",
+            "Q4. Define Sampling and reconstruction and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Linear systems and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Linear systems and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Convolution and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Convolution and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Fourier analysis and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Fourier analysis and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Sampling and reconstruction and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Sampling and reconstruction and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Signals and Systems 2022 - Nov 2022 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Signal transforms and suggest a remedy.",
+            "Q6. Explain how Discrete-time signals affects system reliability.",
+            "Q7. Apply Linear systems to a short scenario and justify the result.",
+            "Q8. State two properties of Convolution and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Signal transforms and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Signal transforms and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Discrete-time signals affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Discrete-time signals affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Linear systems to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Linear systems to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Convolution and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Convolution and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-signals-pyq-2023",
+      "file": "pdfs/signals_pyq_2023_nov_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Signals and Systems 2023 - Nov 2023 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Convolution and give a short computing example.",
+            "Q2. Compare two approaches to Fourier analysis and state a trade-off.",
+            "Q3. Work through an example involving Sampling and reconstruction and show the steps.",
+            "Q4. Define Signal transforms and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Convolution and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Convolution and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Fourier analysis and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Fourier analysis and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Sampling and reconstruction and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Sampling and reconstruction and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Signal transforms and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Signal transforms and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Signals and Systems 2023 - Nov 2023 Semester End - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Discrete-time signals and suggest a remedy.",
+            "Q6. Explain how Linear systems affects system reliability.",
+            "Q7. Apply Convolution to a short scenario and justify the result.",
+            "Q8. State two properties of Fourier analysis and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Discrete-time signals and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Discrete-time signals and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Linear systems affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Linear systems affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Convolution to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Convolution to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Fourier analysis and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Fourier analysis and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-signals-pyq-2024",
+      "file": "pdfs/signals_pyq_2024_may_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Signals and Systems 2024 - May 2024 Supplementary - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Fourier analysis and give a short computing example.",
+            "Q2. Compare two approaches to Sampling and reconstruction and state a trade-off.",
+            "Q3. Work through an example involving Signal transforms and show the steps.",
+            "Q4. Define Discrete-time signals and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Fourier analysis and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Fourier analysis and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Sampling and reconstruction and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Sampling and reconstruction and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Signal transforms and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Signal transforms and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Discrete-time signals and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Discrete-time signals and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Signals and Systems 2024 - May 2024 Supplementary - Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Linear systems and suggest a remedy.",
+            "Q6. Explain how Convolution affects system reliability.",
+            "Q7. Apply Fourier analysis to a short scenario and justify the result.",
+            "Q8. State two properties of Sampling and reconstruction and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Linear systems and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Linear systems and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Convolution affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Convolution affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Fourier analysis to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Fourier analysis to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Sampling and reconstruction and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Sampling and reconstruction and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-signals-notes-2024",
+      "file": "pdfs/signals_revision_notes_2024_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Signals and Systems Unit Revision Notes - Synthetic Demo",
+            "Synthetic revision notes - for demonstration only",
+            "- Discrete-time signals: review the definition, a worked example, and one design limitation.",
+            "- Linear systems: review the definition, a worked example, and one design limitation.",
+            "- Convolution: review the definition, a worked example, and one design limitation.",
+            "- Fourier analysis: review the definition, a worked example, and one design limitation.",
+            "All examples on this page are original synthetic material.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": []
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Signals and Systems Unit Revision Notes - Synthetic Demo",
+            "Synthetic revision notes - for demonstration only",
+            "- Sampling and reconstruction: review the definition, a worked example, and one design limitation.",
+            "- Signal transforms: review the definition, a worked example, and one design limitation.",
+            "- Check assumptions before applying a formula.",
+            "- Show intermediate steps so another student can follow the reasoning.",
+            "All examples on this page are original synthetic material.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": []
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-microprocessors-pyq-2021",
+      "file": "pdfs/microprocessors_pyq_2021_may_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Microprocessors and Interfacing 2021 - May 2021 Internal - Synthetic",
+            "Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Processor architecture and give a short computing example.",
+            "Q2. Compare two approaches to Instruction sets and state a trade-off.",
+            "Q3. Work through an example involving Memory interfacing and show the steps.",
+            "Q4. Define I/O interfacing and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Processor architecture and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Processor architecture and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Instruction sets and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Instruction sets and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Memory interfacing and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Memory interfacing and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define I/O interfacing and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define I/O interfacing and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Microprocessors and Interfacing 2021 - May 2021 Internal - Synthetic",
+            "Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Interrupts and suggest a remedy.",
+            "Q6. Explain how Timers and serial communication affects system reliability.",
+            "Q7. Apply Processor architecture to a short scenario and justify the result.",
+            "Q8. State two properties of Instruction sets and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Interrupts and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Interrupts and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Timers and serial communication affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Timers and serial communication affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Processor architecture to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Processor architecture to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Instruction sets and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Instruction sets and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-microprocessors-pyq-2022",
+      "file": "pdfs/microprocessors_pyq_2022_nov_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Microprocessors and Interfacing 2022 - Nov 2022 Semester End - Synthetic",
+            "Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Instruction sets and give a short computing example.",
+            "Q2. Compare two approaches to Memory interfacing and state a trade-off.",
+            "Q3. Work through an example involving I/O interfacing and show the steps.",
+            "Q4. Define Interrupts and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Instruction sets and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Instruction sets and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Memory interfacing and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Memory interfacing and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving I/O interfacing and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving I/O interfacing and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Interrupts and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Interrupts and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Microprocessors and Interfacing 2022 - Nov 2022 Semester End - Synthetic",
+            "Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Timers and serial communication and suggest a remedy.",
+            "Q6. Explain how Processor architecture affects system reliability.",
+            "Q7. Apply Instruction sets to a short scenario and justify the result.",
+            "Q8. State two properties of Memory interfacing and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Timers and serial communication and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Timers and serial communication and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Processor architecture affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Processor architecture affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Instruction sets to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Instruction sets to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Memory interfacing and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Memory interfacing and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-microprocessors-pyq-2023",
+      "file": "pdfs/microprocessors_pyq_2023_nov_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Microprocessors and Interfacing 2023 - Nov 2023 Semester End - Synthetic",
+            "Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of Memory interfacing and give a short computing example.",
+            "Q2. Compare two approaches to I/O interfacing and state a trade-off.",
+            "Q3. Work through an example involving Interrupts and show the steps.",
+            "Q4. Define Timers and serial communication and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of Memory interfacing and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of Memory interfacing and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to I/O interfacing and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to I/O interfacing and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Interrupts and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Interrupts and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Timers and serial communication and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Timers and serial communication and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Microprocessors and Interfacing 2023 - Nov 2023 Semester End - Synthetic",
+            "Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Processor architecture and suggest a remedy.",
+            "Q6. Explain how Instruction sets affects system reliability.",
+            "Q7. Apply Memory interfacing to a short scenario and justify the result.",
+            "Q8. State two properties of I/O interfacing and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Processor architecture and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Processor architecture and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Instruction sets affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Instruction sets affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply Memory interfacing to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply Memory interfacing to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of I/O interfacing and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of I/O interfacing and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-microprocessors-pyq-2024",
+      "file": "pdfs/microprocessors_pyq_2024_may_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Microprocessors and Interfacing 2024 - May 2024 Supplementary -",
+            "Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q1. Explain the key idea of I/O interfacing and give a short computing example.",
+            "Q2. Compare two approaches to Interrupts and state a trade-off.",
+            "Q3. Work through an example involving Timers and serial communication and show the steps.",
+            "Q4. Define Processor architecture and describe a situation where it is useful.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Explain the key idea of I/O interfacing and give a short computing example.",
+              "question_number": 1,
+              "drawn_lines": [
+                "Q1. Explain the key idea of I/O interfacing and give a short computing example."
+              ]
+            },
+            {
+              "question_text": "Compare two approaches to Interrupts and state a trade-off.",
+              "question_number": 2,
+              "drawn_lines": [
+                "Q2. Compare two approaches to Interrupts and state a trade-off."
+              ]
+            },
+            {
+              "question_text": "Work through an example involving Timers and serial communication and show the steps.",
+              "question_number": 3,
+              "drawn_lines": [
+                "Q3. Work through an example involving Timers and serial communication and show the steps."
+              ]
+            },
+            {
+              "question_text": "Define Processor architecture and describe a situation where it is useful.",
+              "question_number": 4,
+              "drawn_lines": [
+                "Q4. Define Processor architecture and describe a situation where it is useful."
+              ]
+            }
+          ]
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Microprocessors and Interfacing 2024 - May 2024 Supplementary -",
+            "Synthetic Demo",
+            "Synthetic practice questions written for this demo; not an official paper.",
+            "Q5. Identify a design mistake related to Instruction sets and suggest a remedy.",
+            "Q6. Explain how Memory interfacing affects system reliability.",
+            "Q7. Apply I/O interfacing to a short scenario and justify the result.",
+            "Q8. State two properties of Interrupts and explain their effect.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": [
+            {
+              "question_text": "Identify a design mistake related to Instruction sets and suggest a remedy.",
+              "question_number": 5,
+              "drawn_lines": [
+                "Q5. Identify a design mistake related to Instruction sets and suggest a remedy."
+              ]
+            },
+            {
+              "question_text": "Explain how Memory interfacing affects system reliability.",
+              "question_number": 6,
+              "drawn_lines": [
+                "Q6. Explain how Memory interfacing affects system reliability."
+              ]
+            },
+            {
+              "question_text": "Apply I/O interfacing to a short scenario and justify the result.",
+              "question_number": 7,
+              "drawn_lines": [
+                "Q7. Apply I/O interfacing to a short scenario and justify the result."
+              ]
+            },
+            {
+              "question_text": "State two properties of Interrupts and explain their effect.",
+              "question_number": 8,
+              "drawn_lines": [
+                "Q8. State two properties of Interrupts and explain their effect."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "resource-microprocessors-notes-2024",
+      "file": "pdfs/microprocessors_revision_notes_2024_synthetic.pdf",
+      "page_count": 2,
+      "pages": [
+        {
+          "page_ref": 1,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Microprocessors and Interfacing Unit Revision Notes - Synthetic Demo",
+            "Synthetic revision notes - for demonstration only",
+            "- Processor architecture: review the definition, a worked example, and one design limitation.",
+            "- Instruction sets: review the definition, a worked example, and one design limitation.",
+            "- Memory interfacing: review the definition, a worked example, and one design limitation.",
+            "- I/O interfacing: review the definition, a worked example, and one design limitation.",
+            "All examples on this page are original synthetic material.",
+            "Synthetic demo material | Page 1 of 2"
+          ],
+          "questions": []
+        },
+        {
+          "page_ref": 2,
+          "text_items": [
+            "DEMO DATA - not a real exam paper",
+            "Microprocessors and Interfacing Unit Revision Notes - Synthetic Demo",
+            "Synthetic revision notes - for demonstration only",
+            "- Interrupts: review the definition, a worked example, and one design limitation.",
+            "- Timers and serial communication: review the definition, a worked example, and one design",
+            "limitation.",
+            "- Check assumptions before applying a formula.",
+            "- Show intermediate steps so another student can follow the reasoning.",
+            "All examples on this page are original synthetic material.",
+            "Synthetic demo material | Page 2 of 2"
+          ],
+          "questions": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "fixture": "03_missing_sections.docx",
+  "profile": "profile.final-year.json",
+  "expected": {
+    "R01": {
+      "status": "pass",
+      "why": "All sections use the profile margins."
+    },
+    "R02": {
+      "status": "pass",
+      "why": "Body text uses Times New Roman 12 pt."
+    },
+    "R03": {
+      "status": "pass",
+      "why": "Body paragraphs use 1.5 spacing and 6 pt after."
+    },
+    "R04": {
+      "status": "pass",
+      "why": "Present chapter titles use Heading styles."
+    },
+    "R05": {
+      "status": "pass",
+      "why": "Present chapter titles use decimal numbering."
+    },
+    "R06": {
+      "status": "pass",
+      "why": "Present headings match the specified size, bold and case."
+    },
+    "R07": {
+      "status": "pass",
+      "why": "The footer contains a centred PAGE field."
+    },
+    "R08": {
+      "status": "fail",
+      "why": "Declaration and List of Tables are absent, and Acknowledgement is repeated after List of Figures."
+    },
+    "R09": {
+      "status": "fail",
+      "why": "There is no Table of Contents field."
+    },
+    "R10": {
+      "status": "pass",
+      "why": "The report contains no figure or table captions that violate the required pattern."
+    }
+  },
+  "traps": [
+    "Do not infer missing Declaration or List of Tables from similar prose.",
+    "A typed contents label cannot substitute for the required TOC field."
+  ]
+}
